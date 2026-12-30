@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28T05:58:16.057Z",
+  "engine": "webkit",
+  "version": "27.2",
+  "checks": [
+    "Back during a gate stops both pending timers",
+    "Escape skips the gate and keeps the chosen destination",
+    "Returning to the origin from a new search keeps the URL in sync",
+    "An interrupted gate cannot steal a new search result",
+    "Changing reduced motion finishes a crossing immediately",
+    "Rapid deep links settle once at the last address",
+    "Repeated index opening and a new search keep focus",
+    "Preparing more destinations than fit in memory preserves the current city",
+    "Restoring a WebGL context redraws a stationary page",
+    "An unavailable worker falls back to local geometry"
+  ],
+  "failed": [],
+  "errors": [],
+  "remote": []
+}

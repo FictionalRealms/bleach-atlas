@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28T02:51:32.579Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "1512x952",
+  "checks": [
+    [
+      "#/dangai/dangai/time",
+      "rain",
+      "#/human/inner/flood"
+    ],
+    [
+      "#/human/inner/flood",
+      "local",
+      "#/human/inner/rain-city"
+    ],
+    [
+      "#/human/inner/rain-city",
+      "local",
+      "#/human/inner/blades"
+    ],
+    [
+      "#/human/inner/blades",
+      "local",
+      "#/human/inner/truth"
+    ],
+    [
+      "#/human/inner/truth",
+      "rain",
+      "#/royal/royal/forge"
+    ],
+    [
+      "back",
+      "escape",
+      "forge"
+    ]
+  ],
+  "errors": []
+}

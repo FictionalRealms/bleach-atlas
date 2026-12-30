@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28T06:17:21.456Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "390x844",
+  "ratio": "1",
+  "records": [
+    {
+      "id": "soul",
+      "first": "#/soul/compare/50",
+      "at": "#/soul/compare/58",
+      "passed": true
+    },
+    {
+      "id": "human",
+      "first": "#/human/compare/50",
+      "at": "#/human/compare/58",
+      "passed": true
+    }
+  ],
+  "issues": []
+}

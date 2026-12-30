@@ -1,0 +1,950 @@
+[
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "live",
+    "n": 103,
+    "first": 65,
+    "p95": 19,
+    "max": 65,
+    "fps": 84,
+    "late": 3,
+    "over": [
+      [
+        40,
+        40
+      ],
+      [
+        105,
+        65
+      ],
+      [
+        225,
+        53
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "live",
+    "n": 113,
+    "first": 36,
+    "p95": 17,
+    "max": 64,
+    "fps": 92,
+    "late": 3,
+    "over": [
+      [
+        33,
+        33
+      ],
+      [
+        69,
+        36
+      ],
+      [
+        227,
+        64
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "opacity",
+    "n": 116,
+    "first": 30,
+    "p95": 18,
+    "max": 30,
+    "fps": 94,
+    "late": 1,
+    "over": [
+      [
+        30,
+        30
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "opacity",
+    "n": 110,
+    "first": 46,
+    "p95": 18,
+    "max": 46,
+    "fps": 89,
+    "late": 3,
+    "over": [
+      [
+        31,
+        31
+      ],
+      [
+        77,
+        46
+      ],
+      [
+        210,
+        43
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "static",
+    "n": 114,
+    "first": 43,
+    "p95": 17,
+    "max": 43,
+    "fps": 93,
+    "late": 2,
+    "over": [
+      [
+        43,
+        43
+      ],
+      [
+        75,
+        32
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 0,
+    "mode": "static",
+    "n": 100,
+    "first": 60,
+    "p95": 39,
+    "max": 60,
+    "fps": 81,
+    "late": 7,
+    "over": [
+      [
+        60,
+        60
+      ],
+      [
+        115,
+        55
+      ],
+      [
+        629,
+        39
+      ],
+      [
+        920,
+        28
+      ],
+      [
+        963,
+        43
+      ],
+      [
+        1013,
+        41
+      ],
+      [
+        1038,
+        25
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "opacity",
+    "n": 118,
+    "first": 31,
+    "p95": 15,
+    "max": 31,
+    "fps": 96,
+    "late": 1,
+    "over": [
+      [
+        31,
+        31
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "opacity",
+    "n": 108,
+    "first": 60,
+    "p95": 19,
+    "max": 60,
+    "fps": 88,
+    "late": 3,
+    "over": [
+      [
+        50,
+        50
+      ],
+      [
+        110,
+        60
+      ],
+      [
+        220,
+        52
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "static",
+    "n": 116,
+    "first": 32,
+    "p95": 18,
+    "max": 32,
+    "fps": 94,
+    "late": 1,
+    "over": [
+      [
+        32,
+        32
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "static",
+    "n": 114,
+    "first": 42,
+    "p95": 20,
+    "max": 42,
+    "fps": 93,
+    "late": 3,
+    "over": [
+      [
+        42,
+        42
+      ],
+      [
+        81,
+        39
+      ],
+      [
+        628,
+        34
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "live",
+    "n": 109,
+    "first": 30,
+    "p95": 20,
+    "max": 30,
+    "fps": 89,
+    "late": 1,
+    "over": [
+      [
+        30,
+        30
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 1,
+    "mode": "live",
+    "n": 111,
+    "first": 53,
+    "p95": 18,
+    "max": 58,
+    "fps": 90,
+    "late": 3,
+    "over": [
+      [
+        53,
+        53
+      ],
+      [
+        105,
+        43
+      ],
+      [
+        220,
+        58
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "static",
+    "n": 117,
+    "first": 45,
+    "p95": 16,
+    "max": 45,
+    "fps": 95,
+    "late": 2,
+    "over": [
+      [
+        45,
+        45
+      ],
+      [
+        70,
+        25
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "static",
+    "n": 113,
+    "first": 32,
+    "p95": 20,
+    "max": 44,
+    "fps": 92,
+    "late": 3,
+    "over": [
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        636,
+        44
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "live",
+    "n": 113,
+    "first": 40,
+    "p95": 20,
+    "max": 40,
+    "fps": 92,
+    "late": 2,
+    "over": [
+      [
+        40,
+        40
+      ],
+      [
+        190,
+        28
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "live",
+    "n": 108,
+    "first": 43,
+    "p95": 20,
+    "max": 53,
+    "fps": 88,
+    "late": 3,
+    "over": [
+      [
+        34,
+        34
+      ],
+      [
+        77,
+        43
+      ],
+      [
+        225,
+        53
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "opacity",
+    "n": 89,
+    "first": 59,
+    "p95": 24,
+    "max": 82,
+    "fps": 72,
+    "late": 4,
+    "over": [
+      [
+        59,
+        59
+      ],
+      [
+        253,
+        82
+      ],
+      [
+        609,
+        46
+      ],
+      [
+        639,
+        30
+      ]
+    ],
+    "layer": "replica"
+  },
+  {
+    "id": "human",
+    "trial": 2,
+    "mode": "opacity",
+    "n": 114,
+    "first": 41,
+    "p95": 17,
+    "max": 44,
+    "fps": 93,
+    "late": 3,
+    "over": [
+      [
+        35,
+        35
+      ],
+      [
+        76,
+        41
+      ],
+      [
+        210,
+        44
+      ]
+    ],
+    "layer": "human"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "live",
+    "n": 95,
+    "first": 66,
+    "p95": 29,
+    "max": 66,
+    "fps": 77,
+    "late": 6,
+    "over": [
+      [
+        66,
+        66
+      ],
+      [
+        109,
+        43
+      ],
+      [
+        227,
+        57
+      ],
+      [
+        625,
+        26
+      ],
+      [
+        769,
+        35
+      ],
+      [
+        815,
+        29
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "live",
+    "n": 36,
+    "first": 245,
+    "p95": 157,
+    "max": 245,
+    "fps": 29,
+    "late": 8,
+    "over": [
+      [
+        245,
+        245
+      ],
+      [
+        394,
+        149
+      ],
+      [
+        429,
+        35
+      ],
+      [
+        499,
+        33
+      ],
+      [
+        548,
+        49
+      ],
+      [
+        636,
+        88
+      ],
+      [
+        793,
+        157
+      ],
+      [
+        948,
+        155
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "opacity",
+    "n": 105,
+    "first": 40,
+    "p95": 20,
+    "max": 63,
+    "fps": 85,
+    "late": 3,
+    "over": [
+      [
+        40,
+        40
+      ],
+      [
+        75,
+        35
+      ],
+      [
+        234,
+        63
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "opacity",
+    "n": 108,
+    "first": 62,
+    "p95": 19,
+    "max": 62,
+    "fps": 88,
+    "late": 3,
+    "over": [
+      [
+        62,
+        62
+      ],
+      [
+        101,
+        39
+      ],
+      [
+        228,
+        57
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "static",
+    "n": 118,
+    "first": 29,
+    "p95": 18,
+    "max": 54,
+    "fps": 96,
+    "late": 2,
+    "over": [
+      [
+        29,
+        29
+      ],
+      [
+        1128,
+        54
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 0,
+    "mode": "static",
+    "n": 110,
+    "first": 50,
+    "p95": 20,
+    "max": 56,
+    "fps": 89,
+    "late": 3,
+    "over": [
+      [
+        50,
+        50
+      ],
+      [
+        88,
+        38
+      ],
+      [
+        646,
+        56
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "opacity",
+    "n": 108,
+    "first": 33,
+    "p95": 19,
+    "max": 98,
+    "fps": 88,
+    "late": 2,
+    "over": [
+      [
+        33,
+        33
+      ],
+      [
+        274,
+        98
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "opacity",
+    "n": 89,
+    "first": 71,
+    "p95": 52,
+    "max": 71,
+    "fps": 72,
+    "late": 7,
+    "over": [
+      [
+        71,
+        71
+      ],
+      [
+        129,
+        58
+      ],
+      [
+        226,
+        59
+      ],
+      [
+        1020,
+        56
+      ],
+      [
+        1056,
+        36
+      ],
+      [
+        1108,
+        52
+      ],
+      [
+        1141,
+        33
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "static",
+    "n": 105,
+    "first": 74,
+    "p95": 19,
+    "max": 74,
+    "fps": 85,
+    "late": 4,
+    "over": [
+      [
+        74,
+        74
+      ],
+      [
+        99,
+        25
+      ],
+      [
+        642,
+        30
+      ],
+      [
+        812,
+        31
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "static",
+    "n": 114,
+    "first": 38,
+    "p95": 18,
+    "max": 40,
+    "fps": 93,
+    "late": 3,
+    "over": [
+      [
+        38,
+        38
+      ],
+      [
+        75,
+        37
+      ],
+      [
+        632,
+        40
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "live",
+    "n": 113,
+    "first": 41,
+    "p95": 18,
+    "max": 41,
+    "fps": 92,
+    "late": 2,
+    "over": [
+      [
+        41,
+        41
+      ],
+      [
+        201,
+        39
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 1,
+    "mode": "live",
+    "n": 114,
+    "first": 38,
+    "p95": 20,
+    "max": 49,
+    "fps": 93,
+    "late": 3,
+    "over": [
+      [
+        37,
+        37
+      ],
+      [
+        75,
+        38
+      ],
+      [
+        211,
+        49
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "static",
+    "n": 121,
+    "first": 28,
+    "p95": 16,
+    "max": 28,
+    "fps": 98,
+    "late": 1,
+    "over": [
+      [
+        28,
+        28
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "static",
+    "n": 114,
+    "first": 38,
+    "p95": 19,
+    "max": 38,
+    "fps": 93,
+    "late": 3,
+    "over": [
+      [
+        38,
+        38
+      ],
+      [
+        74,
+        36
+      ],
+      [
+        625,
+        34
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "live",
+    "n": 111,
+    "first": 33,
+    "p95": 21,
+    "max": 61,
+    "fps": 90,
+    "late": 5,
+    "over": [
+      [
+        33,
+        33
+      ],
+      [
+        190,
+        26
+      ],
+      [
+        1027,
+        25
+      ],
+      [
+        1101,
+        61
+      ],
+      [
+        1137,
+        36
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "live",
+    "n": 114,
+    "first": 43,
+    "p95": 16,
+    "max": 47,
+    "fps": 92,
+    "late": 3,
+    "over": [
+      [
+        43,
+        43
+      ],
+      [
+        82,
+        39
+      ],
+      [
+        211,
+        47
+      ]
+    ],
+    "layer": "soul"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "opacity",
+    "n": 118,
+    "first": 32,
+    "p95": 18,
+    "max": 32,
+    "fps": 96,
+    "late": 1,
+    "over": [
+      [
+        32,
+        32
+      ]
+    ],
+    "layer": "invasion"
+  },
+  {
+    "id": "soul",
+    "trial": 2,
+    "mode": "opacity",
+    "n": 106,
+    "first": 42,
+    "p95": 20,
+    "max": 59,
+    "fps": 86,
+    "late": 4,
+    "over": [
+      [
+        42,
+        42
+      ],
+      [
+        83,
+        41
+      ],
+      [
+        216,
+        59
+      ],
+      [
+        354,
+        35
+      ]
+    ],
+    "layer": "soul"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28T06:18:43.518Z",
+  "version": "27.2",
+  "engine": "webkit",
+  "size": "1366x768",
+  "articles": 269,
+  "issues": [],
+  "network": [],
+  "tallest": [
+    {
+      "id": "karakura",
+      "lines": 1,
+      "height": 581
+    },
+    {
+      "id": "clinic",
+      "lines": 1,
+      "height": 581
+    },
+    {
+      "id": "shop",
+      "lines": 1,
+      "height": 581
+    },
+    {
+      "id": "school",
+      "lines": 2,
+      "height": 581
+    },
+    {
+      "id": "hospital",
+      "lines": 2,
+      "height": 581
+    },
+    {
+      "id": "warehouse",
+      "lines": 2,
+      "height": 581
+    },
+    {
+      "id": "onose",
+      "lines": 1,
+      "height": 581
+    },
+    {
+      "id": "inoue",
+      "lines": 2,
+      "height": 581
+    }
+  ]
+}

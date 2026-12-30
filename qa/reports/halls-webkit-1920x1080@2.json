@@ -1,0 +1,155 @@
+{
+  "at": "2026-12-28T06:10:44.359Z",
+  "engine": "27.2",
+  "buffer": [
+    3840,
+    2160,
+    "Apple GPU"
+  ],
+  "measurements": [
+    {
+      "scene": "soul/soul/council",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1654,
+      "moving": 130,
+      "fps": 87.22,
+      "p95_ms": 19,
+      "over24ms": 2,
+      "max_ms": 31
+    },
+    {
+      "scene": "hueco/noches/espada",
+      "calls": 288,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1531,
+      "moving": 130,
+      "fps": 97.73,
+      "p95_ms": 17,
+      "over24ms": 0,
+      "max_ms": 21
+    },
+    {
+      "scene": "soul/court/benches",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1538,
+      "moving": 130,
+      "fps": 93.28,
+      "p95_ms": 19,
+      "over24ms": 0,
+      "max_ms": 22
+    },
+    {
+      "scene": "hueco/noches/espada",
+      "calls": 288,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1483,
+      "moving": 130,
+      "fps": 97.43,
+      "p95_ms": 18,
+      "over24ms": 0,
+      "max_ms": 22
+    },
+    {
+      "scene": "soul/court/benches",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1507,
+      "moving": 130,
+      "fps": 95.06,
+      "p95_ms": 16,
+      "over24ms": 1,
+      "max_ms": 26
+    },
+    {
+      "scene": "soul/soul/council",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1613,
+      "moving": 130,
+      "fps": 89.4,
+      "p95_ms": 19,
+      "over24ms": 1,
+      "max_ms": 26
+    },
+    {
+      "scene": "hueco/noches/espada",
+      "calls": 288,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1667,
+      "moving": 130,
+      "fps": 87.58,
+      "p95_ms": 20,
+      "over24ms": 5,
+      "max_ms": 35
+    },
+    {
+      "scene": "soul/soul/council",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1540,
+      "moving": 130,
+      "fps": 96.99,
+      "p95_ms": 19,
+      "over24ms": 0,
+      "max_ms": 22
+    },
+    {
+      "scene": "soul/court/benches",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1639,
+      "moving": 130,
+      "fps": 88.54,
+      "p95_ms": 21,
+      "over24ms": 3,
+      "max_ms": 35
+    },
+    {
+      "scene": "soul/soul/council",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1542,
+      "moving": 130,
+      "fps": 95.13,
+      "p95_ms": 18,
+      "over24ms": 0,
+      "max_ms": 21
+    },
+    {
+      "scene": "hueco/noches/espada",
+      "calls": 288,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1496,
+      "moving": 130,
+      "fps": 96.7,
+      "p95_ms": 18,
+      "over24ms": 0,
+      "max_ms": 20
+    },
+    {
+      "scene": "soul/court/benches",
+      "calls": 432,
+      "active": 130,
+      "sampleCount": 130,
+      "wall_ms": 1481,
+      "moving": 130,
+      "fps": 95.91,
+      "p95_ms": 18,
+      "over24ms": 0,
+      "max_ms": 22
+    }
+  ]
+}

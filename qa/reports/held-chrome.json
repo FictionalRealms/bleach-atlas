@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-28T06:17:14.536Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "trials": [
+    {
+      "id": "soul",
+      "forward": {
+        "position": 100,
+        "hash": "#/soul/invasion",
+        "map": "invasion",
+        "writes": 1
+      },
+      "back": {
+        "position": 61,
+        "hash": "#/soul/compare/61",
+        "map": "soul",
+        "writes": 2
+      },
+      "restored": "#/soul/invasion",
+      "ok": true
+    },
+    {
+      "id": "human",
+      "forward": {
+        "position": 100,
+        "hash": "#/human/replica",
+        "map": "replica",
+        "writes": 1
+      },
+      "back": {
+        "position": 61,
+        "hash": "#/human/compare/61",
+        "map": "human",
+        "writes": 2
+      },
+      "restored": "#/human/replica",
+      "ok": true
+    }
+  ],
+  "issues": []
+}

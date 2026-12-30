@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-28T06:16:38.460Z",
+  "engine": "webkit",
+  "version": "27.2",
+  "trials": [
+    {
+      "id": "soul",
+      "forward": {
+        "position": 100,
+        "hash": "#/soul/invasion",
+        "map": "invasion",
+        "writes": 100
+      },
+      "back": {
+        "position": 61,
+        "hash": "#/soul/invasion",
+        "map": "soul",
+        "writes": 100
+      },
+      "ok": false
+    }
+  ],
+  "issues": [
+    "Attempt to use history.pushState() more than 100 times per 10 seconds"
+  ]
+}

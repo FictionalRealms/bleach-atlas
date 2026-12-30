@@ -1,0 +1,405 @@
+{
+  "method": "Public YouTube watch page metadata. US listed in availableCountries and playableInEmbed enabled. Actual playback is checked in players.json.",
+  "records": [
+    {
+      "id": "_1M1Jz4PuD4",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:18:36.789Z"
+    },
+    {
+      "id": "-YjGPnt_Vgw",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:01.566Z"
+    },
+    {
+      "id": "0py0jenazTk",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:53.437Z"
+    },
+    {
+      "id": "1X4m9rtAoZY",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:26.841Z"
+    },
+    {
+      "id": "1Y5LMAIUl3A",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:05.893Z"
+    },
+    {
+      "id": "4QV9qzc_0K0",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:05.330Z"
+    },
+    {
+      "id": "4yK2DVf3aSs",
+      "creator": "ANIMEGoD",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T02:41:10.100Z"
+    },
+    {
+      "id": "67Dsq3Lsa2I",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:07.718Z"
+    },
+    {
+      "id": "79AsopKPuSo",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:59.392Z"
+    },
+    {
+      "id": "7hsgLNOYQdQ",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:24.919Z"
+    },
+    {
+      "id": "7kcKD9AxADs",
+      "creator": "High Octane",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:49:58.609Z"
+    },
+    {
+      "id": "7OYgOOorH94",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:54.383Z"
+    },
+    {
+      "id": "7rIpIj5A_IA",
+      "creator": "JAJLOPEZ",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:49:57.637Z"
+    },
+    {
+      "id": "8_0IsnCQcSE",
+      "creator": "Ardi-66",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:50:25.821Z"
+    },
+    {
+      "id": "8OfviAY0JOY",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:01.781Z"
+    },
+    {
+      "id": "C9dEiosWQHk",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:49:56.645Z"
+    },
+    {
+      "id": "Dk7WADoAROs",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:47:58.598Z"
+    },
+    {
+      "id": "DmIOG0B95to",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:23.391Z"
+    },
+    {
+      "id": "epOGPSVECq4",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T02:38:06.071Z"
+    },
+    {
+      "id": "er5g62Gm8jg",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:17:35.299Z"
+    },
+    {
+      "id": "gxIxAzHis7A",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:04.812Z"
+    },
+    {
+      "id": "Gz3EQs43sWM",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:56.269Z"
+    },
+    {
+      "id": "HkC41RnLUxY",
+      "creator": "Bleach Production",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:50:01.621Z"
+    },
+    {
+      "id": "huxoVBaHhmo",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:23.192Z"
+    },
+    {
+      "id": "iEq1q1D94II",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:17:36.144Z"
+    },
+    {
+      "id": "iFW5gseurE8",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:27.262Z"
+    },
+    {
+      "id": "JX9dhZJEI4s",
+      "creator": "Tobi orNoTobi",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:50:26.666Z"
+    },
+    {
+      "id": "k5POZaBjGwg",
+      "creator": "AsianGamingxd",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:17:34.377Z"
+    },
+    {
+      "id": "kPoZSvjwXd0",
+      "creator": "Anime Dub City",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:17:38.012Z"
+    },
+    {
+      "id": "mb4lwSEWybI",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:53.537Z"
+    },
+    {
+      "id": "mcG93FZupiA",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:22.436Z"
+    },
+    {
+      "id": "MNp49g5GRCo",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:28.289Z"
+    },
+    {
+      "id": "MpHR0OPqCbs",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:24.158Z"
+    },
+    {
+      "id": "MV22BscqrBs",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:55.351Z"
+    },
+    {
+      "id": "Org12bEO8QU",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:26.144Z"
+    },
+    {
+      "id": "qfOpVxqSxvE",
+      "creator": "Unohana",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:50:00.892Z"
+    },
+    {
+      "id": "r8cnImB-SK4",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:27.784Z"
+    },
+    {
+      "id": "RPEELZRBJeQ",
+      "creator": "Lost Senpai",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:50:27.620Z"
+    },
+    {
+      "id": "S8ol_WtFE0E",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T02:38:05.181Z"
+    },
+    {
+      "id": "sIJzz8BFLfY",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:28.779Z"
+    },
+    {
+      "id": "sJxd0lx1AdY",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:47:58.502Z"
+    },
+    {
+      "id": "tpvvvW2-YdE",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:25.203Z"
+    },
+    {
+      "id": "TUDMTYHjAyA",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:47:10.907Z"
+    },
+    {
+      "id": "U3uXCYAnODI",
+      "creator": "L247AURA",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:50:01.702Z"
+    },
+    {
+      "id": "vSZPsds9kQI",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:32:25.862Z"
+    },
+    {
+      "id": "WJxA_zvbCRg",
+      "creator": "BradNarukami",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T02:38:04.326Z"
+    },
+    {
+      "id": "wMPH2x9em1Q",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:47:13.080Z"
+    },
+    {
+      "id": "xF16L7E2WLw",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:04:03.486Z"
+    },
+    {
+      "id": "YnT0jIt1yts",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T01:17:37.066Z"
+    },
+    {
+      "id": "ZJMtHKrJWvo",
+      "creator": "vizmedia",
+      "public": true,
+      "embed": true,
+      "regionUS": true,
+      "checked": "2026-12-28T00:03:58.137Z"
+    }
+  ]
+}

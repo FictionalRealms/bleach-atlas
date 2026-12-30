@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28T05:10:24.780Z",
+  "version": "159.0.8154.113",
+  "engine": "chrome",
+  "size": "390x844",
+  "articles": 269,
+  "issues": [],
+  "network": [],
+  "tallest": [
+    {
+      "id": "council",
+      "lines": 1,
+      "height": 553
+    },
+    {
+      "id": "hill",
+      "lines": 1,
+      "height": 549
+    },
+    {
+      "id": "cannon",
+      "lines": 1,
+      "height": 547
+    },
+    {
+      "id": "seireitei",
+      "lines": 1,
+      "height": 545
+    },
+    {
+      "id": "tenchuren",
+      "lines": 1,
+      "height": 527
+    },
+    {
+      "id": "clinic",
+      "lines": 1,
+      "height": 525
+    },
+    {
+      "id": "hooden",
+      "lines": 1,
+      "height": 525
+    },
+    {
+      "id": "46",
+      "lines": 1,
+      "height": 515
+    }
+  ]
+}

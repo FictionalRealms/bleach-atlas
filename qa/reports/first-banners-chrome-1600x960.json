@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-28T06:08:26.862Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "1600x960",
+  "checks": [
+    {
+      "view": "front",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    },
+    {
+      "view": "right",
+      "visible": 13,
+      "good": 62,
+      "total": 65,
+      "wrong": [
+        {
+          "id": "squad-8",
+          "center": {
+            "x": 795.5222042507712,
+            "y": 409.85780672156045
+          },
+          "corner": {
+            "x": 779.7557460188191,
+            "y": 363.5860160092068
+          },
+          "hidden": false,
+          "hits": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "other": [
+            null,
+            "squad-10",
+            null,
+            "squad-10",
+            null
+          ]
+        },
+        {
+          "id": "squad-10",
+          "center": {
+            "x": 758.4588346175424,
+            "y": 445.6595339604362
+          },
+          "corner": {
+            "x": 743.5531990304667,
+            "y": 399.9225475715675
+          },
+          "hidden": false,
+          "hits": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "other": [
+            null,
+            "squad-12",
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "view": "left",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    }
+  ],
+  "issues": []
+}

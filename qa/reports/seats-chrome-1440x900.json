@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-28T06:19:09.536Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "1440x900",
+  "spacing": 61.419825435934214,
+  "records": [
+    {
+      "id": "starrk",
+      "rank": 1,
+      "input": "mouse",
+      "label": "Espada 1 · Starrk · Starrk’s Resting Room"
+    },
+    {
+      "id": "barragan",
+      "rank": 2,
+      "input": "keyboard",
+      "label": "Espada 2 · Baraggan · Baraggan’s Court"
+    },
+    {
+      "id": "harribel",
+      "rank": 3,
+      "input": "mouse",
+      "label": "Espada 3 · Harribel · Harribel’s Palace"
+    },
+    {
+      "id": "cuatro",
+      "rank": 4,
+      "input": "keyboard",
+      "label": "Espada 4 · Ulquiorra · Ulquiorra’s Gallery"
+    },
+    {
+      "id": "nnoitra",
+      "rank": 5,
+      "input": "mouse",
+      "label": "Espada 5 · Nnoitra · Nnoitra’s Battlefield"
+    },
+    {
+      "id": "arena",
+      "rank": 6,
+      "input": "keyboard",
+      "label": "Espada 6 · Grimmjow · Grimmjow’s Arena"
+    },
+    {
+      "id": "zommari",
+      "rank": 7,
+      "input": "mouse",
+      "label": "Espada 7 · Zommari · Meditation Room"
+    },
+    {
+      "id": "lab",
+      "rank": 8,
+      "input": "keyboard",
+      "label": "Espada 8 · Szayelaporro · Szayelaporro’s Lab"
+    },
+    {
+      "id": "dark",
+      "rank": 9,
+      "input": "mouse",
+      "label": "Espada 9 · Aaroniero · Aaroniero’s Palace"
+    },
+    {
+      "id": "yammy",
+      "rank": 10,
+      "input": "keyboard",
+      "label": "Espada 10 · Yammy · Yammy’s Battlefield"
+    }
+  ],
+  "branches": [
+    {
+      "id": "dordoni",
+      "no": 103
+    },
+    {
+      "id": "cirucci",
+      "no": 105
+    },
+    {
+      "id": "ganten",
+      "no": 107
+    }
+  ],
+  "issues": []
+}

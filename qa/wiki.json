@@ -1,0 +1,1231 @@
+{
+  "date": "2026-12-28T03:26:15.852Z",
+  "method": "Fandom MediaWiki query + parse, rendered article bodies and section IDs",
+  "titles": 91,
+  "articles": 84,
+  "redirects": 12,
+  "results": {
+    "Adnyeus#Appearance": {
+      "url": "https://bleach.fandom.com/wiki/Adnyeus#Appearance",
+      "ok": true,
+      "canonical": "Soul King",
+      "revision": 620388,
+      "pageID": 16631,
+      "section": "Appearance",
+      "resolved": "https://bleach.fandom.com/wiki/Soul_King#Appearance"
+    },
+    "Bleach: Fade to Black#Mayuri's Breakdown": {
+      "url": "https://bleach.fandom.com/wiki/Bleach%3A_Fade_to_Black#Mayuri's_Breakdown",
+      "ok": true,
+      "canonical": "Bleach: Fade to Black",
+      "revision": 581825,
+      "pageID": 3549,
+      "section": "Mayuri's_Breakdown",
+      "resolved": "https://bleach.fandom.com/wiki/Bleach%3A_Fade_to_Black#Mayuri's_Breakdown"
+    },
+    "Bleach: Memories of Nobody#Encounter in the Graveyard": {
+      "url": "https://bleach.fandom.com/wiki/Bleach%3A_Memories_of_Nobody#Encounter_in_the_Graveyard",
+      "ok": true,
+      "canonical": "Bleach: Memories of Nobody",
+      "revision": 607713,
+      "pageID": 2070,
+      "section": "Encounter_in_the_Graveyard",
+      "resolved": "https://bleach.fandom.com/wiki/Bleach%3A_Memories_of_Nobody#Encounter_in_the_Graveyard"
+    },
+    "Bleach: The DiamondDust Rebellion#Final Clash with a God": {
+      "url": "https://bleach.fandom.com/wiki/Bleach%3A_The_DiamondDust_Rebellion#Final_Clash_with_a_God",
+      "ok": true,
+      "canonical": "Bleach: The DiamondDust Rebellion",
+      "revision": 581823,
+      "pageID": 2247,
+      "section": "Final_Clash_with_a_God",
+      "resolved": "https://bleach.fandom.com/wiki/Bleach%3A_The_DiamondDust_Rebellion#Final_Clash_with_a_God"
+    },
+    "Bount Mansion": {
+      "url": "https://bleach.fandom.com/wiki/Bount_Mansion",
+      "ok": true,
+      "canonical": "Bount Mansion",
+      "revision": 616756,
+      "pageID": 45501,
+      "resolved": "https://bleach.fandom.com/wiki/Bount_Mansion"
+    },
+    "Central 46 Compound": {
+      "url": "https://bleach.fandom.com/wiki/Central_46_Compound",
+      "ok": true,
+      "canonical": "Central 46 Compound",
+      "revision": 600930,
+      "pageID": 10047,
+      "resolved": "https://bleach.fandom.com/wiki/Central_46_Compound"
+    },
+    "Central 46 Compound#Central Underground Assembly Hall": {
+      "url": "https://bleach.fandom.com/wiki/Central_46_Compound#Central_Underground_Assembly_Hall",
+      "ok": true,
+      "canonical": "Central 46 Compound",
+      "revision": 600930,
+      "pageID": 10047,
+      "section": "Central_Underground_Assembly_Hall",
+      "resolved": "https://bleach.fandom.com/wiki/Central_46_Compound#Central_Underground_Assembly_Hall"
+    },
+    "Central 46 Compound#Daireishokairō": {
+      "url": "https://bleach.fandom.com/wiki/Central_46_Compound#Daireishokair%C5%8D",
+      "ok": true,
+      "canonical": "Central 46 Compound",
+      "revision": 600930,
+      "pageID": 10047,
+      "section": "Daireishokairō",
+      "resolved": "https://bleach.fandom.com/wiki/Central_46_Compound#Daireishokair%C5%8D"
+    },
+    "Central 46 Compound#Seijōtōkyorin": {
+      "url": "https://bleach.fandom.com/wiki/Central_46_Compound#Seij%C5%8Dt%C5%8Dkyorin",
+      "ok": true,
+      "canonical": "Central 46 Compound",
+      "revision": 600930,
+      "pageID": 10047,
+      "section": "Seijōtōkyorin",
+      "resolved": "https://bleach.fandom.com/wiki/Central_46_Compound#Seij%C5%8Dt%C5%8Dkyorin"
+    },
+    "Central Great Underground Prison": {
+      "url": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison",
+      "ok": true,
+      "canonical": "Central Great Underground Prison",
+      "revision": 602699,
+      "pageID": 105161,
+      "resolved": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison"
+    },
+    "Central Great Underground Prison#3rd Level: Shugō": {
+      "url": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison#3rd_Level%3A_Shug%C5%8D",
+      "ok": true,
+      "canonical": "Central Great Underground Prison",
+      "revision": 602699,
+      "pageID": 105161,
+      "section": "3rd_Level:_Shugō",
+      "resolved": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison#3rd_Level%3A_Shug%C5%8D"
+    },
+    "Central Great Underground Prison#8th Level: Muken": {
+      "url": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison#8th_Level%3A_Muken",
+      "ok": true,
+      "canonical": "Central Great Underground Prison",
+      "revision": 602699,
+      "pageID": 105161,
+      "section": "8th_Level:_Muken",
+      "resolved": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison#8th_Level%3A_Muken"
+    },
+    "Charismatic Dr. Mayuri Kurotsuchi's Magical Clinic": {
+      "url": "https://bleach.fandom.com/wiki/Charismatic_Dr._Mayuri_Kurotsuchi's_Magical_Clinic",
+      "ok": true,
+      "canonical": "Twelfth Division",
+      "revision": 602674,
+      "pageID": 2763,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Twelfth_Division#Barracks"
+    },
+    "Coin Gate": {
+      "url": "https://bleach.fandom.com/wiki/Coin_Gate",
+      "ok": true,
+      "canonical": "Coin Gate",
+      "revision": 617860,
+      "pageID": 120123,
+      "resolved": "https://bleach.fandom.com/wiki/Coin_Gate"
+    },
+    "Dangai": {
+      "url": "https://bleach.fandom.com/wiki/Dangai",
+      "ok": true,
+      "canonical": "Dangai",
+      "revision": 602536,
+      "pageID": 5583,
+      "resolved": "https://bleach.fandom.com/wiki/Dangai"
+    },
+    "Dangai#Fake Karakura Town arc": {
+      "url": "https://bleach.fandom.com/wiki/Dangai#Fake_Karakura_Town_arc",
+      "ok": true,
+      "canonical": "Dangai",
+      "revision": 602536,
+      "pageID": 5583,
+      "section": "Fake_Karakura_Town_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Dangai#Fake_Karakura_Town_arc"
+    },
+    "Dangai#Kōryū": {
+      "url": "https://bleach.fandom.com/wiki/Dangai#K%C5%8Dry%C5%AB",
+      "ok": true,
+      "canonical": "Dangai",
+      "revision": 602536,
+      "pageID": 5583,
+      "section": "Kōryū",
+      "resolved": "https://bleach.fandom.com/wiki/Dangai#K%C5%8Dry%C5%AB"
+    },
+    "Dangai#Kōtotsu": {
+      "url": "https://bleach.fandom.com/wiki/Dangai#K%C5%8Dtotsu",
+      "ok": true,
+      "canonical": "Dangai",
+      "revision": 602536,
+      "pageID": 5583,
+      "section": "Kōtotsu",
+      "resolved": "https://bleach.fandom.com/wiki/Dangai#K%C5%8Dtotsu"
+    },
+    "Dangai#Soul Society arc": {
+      "url": "https://bleach.fandom.com/wiki/Dangai#Soul_Society_arc",
+      "ok": true,
+      "canonical": "Dangai",
+      "revision": 602536,
+      "pageID": 5583,
+      "section": "Soul_Society_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Dangai#Soul_Society_arc"
+    },
+    "Dollhouse": {
+      "url": "https://bleach.fandom.com/wiki/Dollhouse",
+      "ok": true,
+      "canonical": "Riruka Dokugamine",
+      "revision": 617662,
+      "pageID": 46468,
+      "section": "Fullbring",
+      "resolved": "https://bleach.fandom.com/wiki/Riruka_Dokugamine#Fullbring"
+    },
+    "Eighth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Eighth_Division#Barracks",
+      "ok": true,
+      "canonical": "Eighth Division",
+      "revision": 592046,
+      "pageID": 2748,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Eighth_Division#Barracks"
+    },
+    "Eleventh Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Eleventh_Division#Barracks",
+      "ok": true,
+      "canonical": "Eleventh Division",
+      "revision": 617542,
+      "pageID": 2760,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Eleventh_Division#Barracks"
+    },
+    "Fake Karakura Town": {
+      "url": "https://bleach.fandom.com/wiki/Fake_Karakura_Town",
+      "ok": true,
+      "canonical": "Karakura Town",
+      "revision": 610290,
+      "pageID": 2214,
+      "resolved": "https://bleach.fandom.com/wiki/Karakura_Town"
+    },
+    "Fake Karakura Town arc": {
+      "url": "https://bleach.fandom.com/wiki/Fake_Karakura_Town_arc",
+      "ok": true,
+      "canonical": "White Invasion",
+      "revision": 601940,
+      "pageID": 22766,
+      "resolved": "https://bleach.fandom.com/wiki/White_Invasion"
+    },
+    "Fake Karakura Town arc#Early Stages": {
+      "url": "https://bleach.fandom.com/wiki/Fake_Karakura_Town_arc#Early_Stages",
+      "ok": true,
+      "canonical": "White Invasion",
+      "revision": 601940,
+      "pageID": 22766,
+      "section": "Early_Stages",
+      "resolved": "https://bleach.fandom.com/wiki/White_Invasion#Early_Stages"
+    },
+    "Fifth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Fifth_Division#Barracks",
+      "ok": true,
+      "canonical": "Fifth Division",
+      "revision": 602479,
+      "pageID": 2731,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Fifth_Division#Barracks"
+    },
+    "First Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/First_Division#Barracks",
+      "ok": true,
+      "canonical": "First Division",
+      "revision": 618462,
+      "pageID": 2713,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/First_Division#Barracks"
+    },
+    "Forest of Menos": {
+      "url": "https://bleach.fandom.com/wiki/Forest_of_Menos",
+      "ok": true,
+      "canonical": "Forest of Menos",
+      "revision": 600999,
+      "pageID": 2210,
+      "resolved": "https://bleach.fandom.com/wiki/Forest_of_Menos"
+    },
+    "Fourth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Fourth_Division#Barracks",
+      "ok": true,
+      "canonical": "Fourth Division",
+      "revision": 606996,
+      "pageID": 2725,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Fourth_Division#Barracks"
+    },
+    "Garganta": {
+      "url": "https://bleach.fandom.com/wiki/Garganta",
+      "ok": true,
+      "canonical": "Garganta",
+      "revision": 611439,
+      "pageID": 5020,
+      "resolved": "https://bleach.fandom.com/wiki/Garganta"
+    },
+    "Garganta#Access": {
+      "url": "https://bleach.fandom.com/wiki/Garganta#Access",
+      "ok": true,
+      "canonical": "Garganta",
+      "revision": 611439,
+      "pageID": 5020,
+      "section": "Access",
+      "resolved": "https://bleach.fandom.com/wiki/Garganta#Access"
+    },
+    "Gatonden": {
+      "url": "https://bleach.fandom.com/wiki/Gatonden",
+      "ok": true,
+      "canonical": "Gatonden",
+      "revision": 573589,
+      "pageID": 67224,
+      "resolved": "https://bleach.fandom.com/wiki/Gatonden"
+    },
+    "Giant Hollow Fortress": {
+      "url": "https://bleach.fandom.com/wiki/Giant_Hollow_Fortress",
+      "ok": true,
+      "canonical": "Giant Hollow Fortress",
+      "revision": 601959,
+      "pageID": 9029,
+      "resolved": "https://bleach.fandom.com/wiki/Giant_Hollow_Fortress"
+    },
+    "Gin Tonbo": {
+      "url": "https://bleach.fandom.com/wiki/Gin_Tonbo",
+      "ok": true,
+      "canonical": "Gin Tonbo",
+      "revision": 541420,
+      "pageID": 35488,
+      "resolved": "https://bleach.fandom.com/wiki/Gin_Tonbo"
+    },
+    "Gotei 13": {
+      "url": "https://bleach.fandom.com/wiki/Gotei_13",
+      "ok": true,
+      "canonical": "Gotei 13",
+      "revision": 617540,
+      "pageID": 2113,
+      "resolved": "https://bleach.fandom.com/wiki/Gotei_13"
+    },
+    "Hell": {
+      "url": "https://bleach.fandom.com/wiki/Hell",
+      "ok": true,
+      "canonical": "Hell",
+      "revision": 611378,
+      "pageID": 2273,
+      "resolved": "https://bleach.fandom.com/wiki/Hell"
+    },
+    "Hell#Notable Residents": {
+      "url": "https://bleach.fandom.com/wiki/Hell#Notable_Residents",
+      "ok": true,
+      "canonical": "Hell",
+      "revision": 611378,
+      "pageID": 2273,
+      "section": "Notable_Residents",
+      "resolved": "https://bleach.fandom.com/wiki/Hell#Notable_Residents"
+    },
+    "Hell#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Hell#Overview",
+      "ok": true,
+      "canonical": "Hell",
+      "revision": 611378,
+      "pageID": 2273,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Hell#Overview"
+    },
+    "Hell/Movie Continuity": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity"
+    },
+    "Hell/Movie Continuity#The First Level": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_First_Level",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "section": "The_First_Level",
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_First_Level"
+    },
+    "Hell/Movie Continuity#The Fourth Level": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Fourth_Level",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "section": "The_Fourth_Level",
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Fourth_Level"
+    },
+    "Hell/Movie Continuity#The Lowermost Level": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Lowermost_Level",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "section": "The_Lowermost_Level",
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Lowermost_Level"
+    },
+    "Hell/Movie Continuity#The Second Level": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Second_Level",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "section": "The_Second_Level",
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Second_Level"
+    },
+    "Hell/Movie Continuity#The Third Level": {
+      "url": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Third_Level",
+      "ok": true,
+      "canonical": "Hell/Movie Continuity",
+      "revision": 616577,
+      "pageID": 129715,
+      "section": "The_Third_Level",
+      "resolved": "https://bleach.fandom.com/wiki/Hell/Movie_Continuity#The_Third_Level"
+    },
+    "Hokutan": {
+      "url": "https://bleach.fandom.com/wiki/Hokutan",
+      "ok": true,
+      "canonical": "Rukongai",
+      "revision": 615263,
+      "pageID": 2212,
+      "resolved": "https://bleach.fandom.com/wiki/Rukongai"
+    },
+    "Hueco Mundo": {
+      "url": "https://bleach.fandom.com/wiki/Hueco_Mundo",
+      "ok": true,
+      "canonical": "Hueco Mundo",
+      "revision": 614461,
+      "pageID": 2074,
+      "resolved": "https://bleach.fandom.com/wiki/Hueco_Mundo"
+    },
+    "Hueco Mundo#Locations": {
+      "url": "https://bleach.fandom.com/wiki/Hueco_Mundo#Locations",
+      "ok": true,
+      "canonical": "Hueco Mundo",
+      "revision": 614461,
+      "pageID": 2074,
+      "section": "Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Hueco_Mundo#Locations"
+    },
+    "Hueco Mundo#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Hueco_Mundo#Overview",
+      "ok": true,
+      "canonical": "Hueco Mundo",
+      "revision": 614461,
+      "pageID": 2074,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Hueco_Mundo#Overview"
+    },
+    "Human World": {
+      "url": "https://bleach.fandom.com/wiki/Human_World",
+      "ok": true,
+      "canonical": "Human World",
+      "revision": 614295,
+      "pageID": 2209,
+      "resolved": "https://bleach.fandom.com/wiki/Human_World"
+    },
+    "Hōōden": {
+      "url": "https://bleach.fandom.com/wiki/H%C5%8D%C5%8Dden",
+      "ok": true,
+      "canonical": "Hōōden",
+      "revision": 577843,
+      "pageID": 68656,
+      "resolved": "https://bleach.fandom.com/wiki/H%C5%8D%C5%8Dden"
+    },
+    "Hōōden#Ōetsu Nimaiya's Forge": {
+      "url": "https://bleach.fandom.com/wiki/H%C5%8D%C5%8Dden#%C5%8Cetsu_Nimaiya's_Forge",
+      "ok": true,
+      "canonical": "Hōōden",
+      "revision": 577843,
+      "pageID": 68656,
+      "section": "Ōetsu_Nimaiya's_Forge",
+      "resolved": "https://bleach.fandom.com/wiki/H%C5%8D%C5%8Dden#%C5%8Cetsu_Nimaiya's_Forge"
+    },
+    "Invaders Must Die": {
+      "url": "https://bleach.fandom.com/wiki/Invaders_Must_Die",
+      "ok": true,
+      "canonical": "Yukio Hans Vorarlberna",
+      "revision": 619121,
+      "pageID": 42405,
+      "section": "Fullbring",
+      "resolved": "https://bleach.fandom.com/wiki/Yukio_Hans_Vorarlberna#Fullbring"
+    },
+    "Irazu Sandō": {
+      "url": "https://bleach.fandom.com/wiki/Irazu_Sand%C5%8D",
+      "ok": true,
+      "canonical": "Irazu Sandō",
+      "revision": 618348,
+      "pageID": 138579,
+      "resolved": "https://bleach.fandom.com/wiki/Irazu_Sand%C5%8D"
+    },
+    "Jin Kariya#History": {
+      "url": "https://bleach.fandom.com/wiki/Jin_Kariya#History",
+      "ok": true,
+      "canonical": "Jin Kariya",
+      "revision": 616805,
+      "pageID": 2242,
+      "section": "History",
+      "resolved": "https://bleach.fandom.com/wiki/Jin_Kariya#History"
+    },
+    "Jōkaishō": {
+      "url": "https://bleach.fandom.com/wiki/J%C5%8Dkaish%C5%8D",
+      "ok": true,
+      "canonical": "Jōkaishō",
+      "revision": 616755,
+      "pageID": 117005,
+      "resolved": "https://bleach.fandom.com/wiki/J%C5%8Dkaish%C5%8D"
+    },
+    "Kagamino City": {
+      "url": "https://bleach.fandom.com/wiki/Kagamino_City",
+      "ok": true,
+      "canonical": "Kagamino City",
+      "revision": 601109,
+      "pageID": 9917,
+      "resolved": "https://bleach.fandom.com/wiki/Kagamino_City"
+    },
+    "Kagerōza Inaba": {
+      "url": "https://bleach.fandom.com/wiki/Kager%C5%8Dza_Inaba",
+      "ok": true,
+      "canonical": "Kagerōza Inaba",
+      "revision": 602302,
+      "pageID": 45797,
+      "resolved": "https://bleach.fandom.com/wiki/Kager%C5%8Dza_Inaba"
+    },
+    "Kakaku Taihō": {
+      "url": "https://bleach.fandom.com/wiki/Kakaku_Taih%C5%8D",
+      "ok": true,
+      "canonical": "Kakaku Taihō",
+      "revision": 586784,
+      "pageID": 33411,
+      "resolved": "https://bleach.fandom.com/wiki/Kakaku_Taih%C5%8D"
+    },
+    "Kakaku Taihō#Replica": {
+      "url": "https://bleach.fandom.com/wiki/Kakaku_Taih%C5%8D#Replica",
+      "ok": true,
+      "canonical": "Kakaku Taihō",
+      "revision": 586784,
+      "pageID": 33411,
+      "section": "Replica",
+      "resolved": "https://bleach.fandom.com/wiki/Kakaku_Taih%C5%8D#Replica"
+    },
+    "Karakura High School": {
+      "url": "https://bleach.fandom.com/wiki/Karakura_High_School",
+      "ok": true,
+      "canonical": "Karakura High School",
+      "revision": 612271,
+      "pageID": 3548,
+      "resolved": "https://bleach.fandom.com/wiki/Karakura_High_School"
+    },
+    "Karakura Hospital": {
+      "url": "https://bleach.fandom.com/wiki/Karakura_Hospital",
+      "ok": true,
+      "canonical": "Karakura Hospital",
+      "revision": 602632,
+      "pageID": 9991,
+      "resolved": "https://bleach.fandom.com/wiki/Karakura_Hospital"
+    },
+    "Karakura Town": {
+      "url": "https://bleach.fandom.com/wiki/Karakura_Town",
+      "ok": true,
+      "canonical": "Karakura Town",
+      "revision": 610290,
+      "pageID": 2214,
+      "resolved": "https://bleach.fandom.com/wiki/Karakura_Town"
+    },
+    "Karakura Town#Geography": {
+      "url": "https://bleach.fandom.com/wiki/Karakura_Town#Geography",
+      "ok": true,
+      "canonical": "Karakura Town",
+      "revision": 610290,
+      "pageID": 2214,
+      "section": "Geography",
+      "resolved": "https://bleach.fandom.com/wiki/Karakura_Town#Geography"
+    },
+    "Kasumiōji Clan": {
+      "url": "https://bleach.fandom.com/wiki/Kasumi%C5%8Dji_Clan",
+      "ok": true,
+      "canonical": "Kasumiōji Clan",
+      "revision": 592039,
+      "pageID": 3416,
+      "resolved": "https://bleach.fandom.com/wiki/Kasumi%C5%8Dji_Clan"
+    },
+    "Keikaigi": {
+      "url": "https://bleach.fandom.com/wiki/Keikaigi",
+      "ok": true,
+      "canonical": "Keikaigi",
+      "revision": 618744,
+      "pageID": 49942,
+      "resolved": "https://bleach.fandom.com/wiki/Keikaigi"
+    },
+    "Kirinden": {
+      "url": "https://bleach.fandom.com/wiki/Kirinden",
+      "ok": true,
+      "canonical": "Kirinden",
+      "revision": 592372,
+      "pageID": 66953,
+      "resolved": "https://bleach.fandom.com/wiki/Kirinden"
+    },
+    "Kirinden#Features": {
+      "url": "https://bleach.fandom.com/wiki/Kirinden#Features",
+      "ok": true,
+      "canonical": "Kirinden",
+      "revision": 592372,
+      "pageID": 66953,
+      "section": "Features",
+      "resolved": "https://bleach.fandom.com/wiki/Kirinden#Features"
+    },
+    "Konsō Reisai": {
+      "url": "https://bleach.fandom.com/wiki/Kons%C5%8D_Reisai",
+      "ok": true,
+      "canonical": "Konsō",
+      "revision": 610099,
+      "pageID": 10891,
+      "section": "Konsō_Reisai",
+      "resolved": "https://bleach.fandom.com/wiki/Kons%C5%8D#Kons%C5%8D_Reisai"
+    },
+    "Kuchiki Manor": {
+      "url": "https://bleach.fandom.com/wiki/Kuchiki_Manor",
+      "ok": true,
+      "canonical": "Kuchiki Manor",
+      "revision": 517427,
+      "pageID": 36189,
+      "resolved": "https://bleach.fandom.com/wiki/Kuchiki_Manor"
+    },
+    "Kurosaki Clinic": {
+      "url": "https://bleach.fandom.com/wiki/Kurosaki_Clinic",
+      "ok": true,
+      "canonical": "Kurosaki Clinic",
+      "revision": 603187,
+      "pageID": 2829,
+      "resolved": "https://bleach.fandom.com/wiki/Kurosaki_Clinic"
+    },
+    "Kōga Kuchiki#Zanpakutō Unknown Tales arc (anime only)": {
+      "url": "https://bleach.fandom.com/wiki/K%C5%8Dga_Kuchiki#Zanpakut%C5%8D_Unknown_Tales_arc_(anime_only)",
+      "ok": true,
+      "canonical": "Kōga Kuchiki",
+      "revision": 620185,
+      "pageID": 18683,
+      "section": "Zanpakutō_Unknown_Tales_arc_(anime_only)",
+      "resolved": "https://bleach.fandom.com/wiki/K%C5%8Dga_Kuchiki#Zanpakut%C5%8D_Unknown_Tales_arc_(anime_only)"
+    },
+    "Kūkaku Shiba": {
+      "url": "https://bleach.fandom.com/wiki/K%C5%ABkaku_Shiba",
+      "ok": true,
+      "canonical": "Kūkaku Shiba",
+      "revision": 619051,
+      "pageID": 2314,
+      "resolved": "https://bleach.fandom.com/wiki/K%C5%ABkaku_Shiba"
+    },
+    "Kūmon": {
+      "url": "https://bleach.fandom.com/wiki/K%C5%ABmon",
+      "ok": true,
+      "canonical": "Kūmon",
+      "revision": 619110,
+      "pageID": 86126,
+      "resolved": "https://bleach.fandom.com/wiki/K%C5%ABmon"
+    },
+    "Las Noches": {
+      "url": "https://bleach.fandom.com/wiki/Las_Noches",
+      "ok": true,
+      "canonical": "Las Noches",
+      "revision": 607981,
+      "pageID": 2211,
+      "resolved": "https://bleach.fandom.com/wiki/Las_Noches"
+    },
+    "Las Noches#Laws": {
+      "url": "https://bleach.fandom.com/wiki/Las_Noches#Laws",
+      "ok": true,
+      "canonical": "Las Noches",
+      "revision": 607981,
+      "pageID": 2211,
+      "section": "Laws",
+      "resolved": "https://bleach.fandom.com/wiki/Las_Noches#Laws"
+    },
+    "Las Noches#Locations": {
+      "url": "https://bleach.fandom.com/wiki/Las_Noches#Locations",
+      "ok": true,
+      "canonical": "Las Noches",
+      "revision": 607981,
+      "pageID": 2211,
+      "section": "Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Las_Noches#Locations"
+    },
+    "Las Noches#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Las_Noches#Overview",
+      "ok": true,
+      "canonical": "Las Noches",
+      "revision": 607981,
+      "pageID": 2211,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Las_Noches#Overview"
+    },
+    "Locations": {
+      "url": "https://bleach.fandom.com/wiki/Locations",
+      "ok": true,
+      "canonical": "Locations",
+      "revision": 606207,
+      "pageID": 2919,
+      "resolved": "https://bleach.fandom.com/wiki/Locations"
+    },
+    "London#Front London": {
+      "url": "https://bleach.fandom.com/wiki/London#Front_London",
+      "ok": true,
+      "canonical": "London",
+      "revision": 606212,
+      "pageID": 120170,
+      "section": "Front_London",
+      "resolved": "https://bleach.fandom.com/wiki/London#Front_London"
+    },
+    "London#Reverse London": {
+      "url": "https://bleach.fandom.com/wiki/London#Reverse_London",
+      "ok": true,
+      "canonical": "London",
+      "revision": 606212,
+      "pageID": 120170,
+      "section": "Reverse_London",
+      "resolved": "https://bleach.fandom.com/wiki/London#Reverse_London"
+    },
+    "Masaki Kurosaki": {
+      "url": "https://bleach.fandom.com/wiki/Masaki_Kurosaki",
+      "ok": true,
+      "canonical": "Masaki Kurosaki",
+      "revision": 618818,
+      "pageID": 2298,
+      "resolved": "https://bleach.fandom.com/wiki/Masaki_Kurosaki"
+    },
+    "Mimihagi#History": {
+      "url": "https://bleach.fandom.com/wiki/Mimihagi#History",
+      "ok": true,
+      "canonical": "Mimihagi",
+      "revision": 618328,
+      "pageID": 101597,
+      "section": "History",
+      "resolved": "https://bleach.fandom.com/wiki/Mimihagi#History"
+    },
+    "Muken": {
+      "url": "https://bleach.fandom.com/wiki/Muken",
+      "ok": true,
+      "canonical": "Central Great Underground Prison",
+      "revision": 602699,
+      "pageID": 105161,
+      "section": "8th_Level:_Muken",
+      "resolved": "https://bleach.fandom.com/wiki/Central_Great_Underground_Prison#8th_Level%3A_Muken"
+    },
+    "NO BREATHES FROM HELL": {
+      "url": "https://bleach.fandom.com/wiki/NO_BREATHES_FROM_HELL",
+      "ok": true,
+      "canonical": "NO BREATHES FROM HELL",
+      "revision": 601178,
+      "pageID": 133441,
+      "resolved": "https://bleach.fandom.com/wiki/NO_BREATHES_FROM_HELL"
+    },
+    "Naruki City": {
+      "url": "https://bleach.fandom.com/wiki/Naruki_City",
+      "ok": true,
+      "canonical": "Naruki City",
+      "revision": 602444,
+      "pageID": 46446,
+      "resolved": "https://bleach.fandom.com/wiki/Naruki_City"
+    },
+    "Naruki City#History": {
+      "url": "https://bleach.fandom.com/wiki/Naruki_City#History",
+      "ok": true,
+      "canonical": "Naruki City",
+      "revision": 602444,
+      "pageID": 46446,
+      "section": "History",
+      "resolved": "https://bleach.fandom.com/wiki/Naruki_City#History"
+    },
+    "Nest of Maggots": {
+      "url": "https://bleach.fandom.com/wiki/Nest_of_Maggots",
+      "ok": true,
+      "canonical": "Nest of Maggots",
+      "revision": 603095,
+      "pageID": 3318,
+      "resolved": "https://bleach.fandom.com/wiki/Nest_of_Maggots"
+    },
+    "Ninth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Ninth_Division#Barracks",
+      "ok": true,
+      "canonical": "Ninth Division",
+      "revision": 603079,
+      "pageID": 2753,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Ninth_Division#Barracks"
+    },
+    "Primordial Sea": {
+      "url": "https://bleach.fandom.com/wiki/Primordial_Sea",
+      "ok": true,
+      "canonical": "Primordial Sea",
+      "revision": 618194,
+      "pageID": 139945,
+      "resolved": "https://bleach.fandom.com/wiki/Primordial_Sea"
+    },
+    "Rukia Kuchiki#Soul Society arc": {
+      "url": "https://bleach.fandom.com/wiki/Rukia_Kuchiki#Soul_Society_arc",
+      "ok": true,
+      "canonical": "Rukia Kuchiki",
+      "revision": 619025,
+      "pageID": 2177,
+      "section": "Soul_Society_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Rukia_Kuchiki#Soul_Society_arc"
+    },
+    "Rukongai": {
+      "url": "https://bleach.fandom.com/wiki/Rukongai",
+      "ok": true,
+      "canonical": "Rukongai",
+      "revision": 615263,
+      "pageID": 2212,
+      "resolved": "https://bleach.fandom.com/wiki/Rukongai"
+    },
+    "Rukongai#Known Districts": {
+      "url": "https://bleach.fandom.com/wiki/Rukongai#Known_Districts",
+      "ok": true,
+      "canonical": "Rukongai",
+      "revision": 615263,
+      "pageID": 2212,
+      "section": "Known_Districts",
+      "resolved": "https://bleach.fandom.com/wiki/Rukongai#Known_Districts"
+    },
+    "Schatten Bereich": {
+      "url": "https://bleach.fandom.com/wiki/Schatten_Bereich",
+      "ok": true,
+      "canonical": "Silbern",
+      "revision": 616381,
+      "pageID": 85197,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Silbern#Overview"
+    },
+    "Second Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Second_Division#Barracks",
+      "ok": true,
+      "canonical": "Second Division",
+      "revision": 611549,
+      "pageID": 2719,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Second_Division#Barracks"
+    },
+    "Seireitei": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei"
+    },
+    "Seireitei Communication": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei_Communication",
+      "ok": true,
+      "canonical": "Seireitei Communication",
+      "revision": 607101,
+      "pageID": 19318,
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei_Communication"
+    },
+    "Seireitei#Gatekeepers": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei#Gatekeepers",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "section": "Gatekeepers",
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei#Gatekeepers"
+    },
+    "Seireitei#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei#Overview",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei#Overview"
+    },
+    "Seireitei#Seireitei Locations": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei#Seireitei_Locations",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "section": "Seireitei_Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei#Seireitei_Locations"
+    },
+    "Seireitei#Trivia": {
+      "url": "https://bleach.fandom.com/wiki/Seireitei#Trivia",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "section": "Trivia",
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei#Trivia"
+    },
+    "Senkaimon": {
+      "url": "https://bleach.fandom.com/wiki/Senkaimon",
+      "ok": true,
+      "canonical": "Senkaimon",
+      "revision": 619563,
+      "pageID": 2859,
+      "resolved": "https://bleach.fandom.com/wiki/Senkaimon"
+    },
+    "Senkaimon#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Senkaimon#Overview",
+      "ok": true,
+      "canonical": "Senkaimon",
+      "revision": 619563,
+      "pageID": 2859,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Senkaimon#Overview"
+    },
+    "Senkaimon#Variations": {
+      "url": "https://bleach.fandom.com/wiki/Senkaimon#Variations",
+      "ok": true,
+      "canonical": "Senkaimon",
+      "revision": 619563,
+      "pageID": 2859,
+      "section": "Variations",
+      "resolved": "https://bleach.fandom.com/wiki/Senkaimon#Variations"
+    },
+    "Senzaikyū": {
+      "url": "https://bleach.fandom.com/wiki/Senzaiky%C5%AB",
+      "ok": true,
+      "canonical": "Seireitei",
+      "revision": 604338,
+      "pageID": 2213,
+      "section": "Seireitei_Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Seireitei#Seireitei_Locations"
+    },
+    "Seventh Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Seventh_Division#Barracks",
+      "ok": true,
+      "canonical": "Seventh Division",
+      "revision": 592037,
+      "pageID": 2744,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Seventh_Division#Barracks"
+    },
+    "Shin'ō Academy": {
+      "url": "https://bleach.fandom.com/wiki/Shin'%C5%8D_Academy",
+      "ok": true,
+      "canonical": "Shin'ō Academy",
+      "revision": 612629,
+      "pageID": 10179,
+      "resolved": "https://bleach.fandom.com/wiki/Shin'%C5%8D_Academy"
+    },
+    "Shinigami Research and Development Institute": {
+      "url": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute",
+      "ok": true,
+      "canonical": "Shinigami Research and Development Institute",
+      "revision": 620355,
+      "pageID": 4863,
+      "resolved": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute"
+    },
+    "Shinigami Research and Development Institute#Hidden Laboratory": {
+      "url": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute#Hidden_Laboratory",
+      "ok": true,
+      "canonical": "Shinigami Research and Development Institute",
+      "revision": 620355,
+      "pageID": 4863,
+      "section": "Hidden_Laboratory",
+      "resolved": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute#Hidden_Laboratory"
+    },
+    "Shinigami Research and Development Institute#Sub-labs": {
+      "url": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute#Sub-labs",
+      "ok": true,
+      "canonical": "Shinigami Research and Development Institute",
+      "revision": 620355,
+      "pageID": 4863,
+      "section": "Sub-labs",
+      "resolved": "https://bleach.fandom.com/wiki/Shinigami_Research_and_Development_Institute#Sub-labs"
+    },
+    "Shisō Keppū#Description": {
+      "url": "https://bleach.fandom.com/wiki/Shis%C5%8D_Kepp%C5%AB#Description",
+      "ok": true,
+      "canonical": "Shisō Keppū",
+      "revision": 620501,
+      "pageID": 19842,
+      "section": "Description",
+      "resolved": "https://bleach.fandom.com/wiki/Shis%C5%8D_Kepp%C5%AB#Description"
+    },
+    "Shūkurō Tsukishima#The Lost Substitute Shinigami arc": {
+      "url": "https://bleach.fandom.com/wiki/Sh%C5%ABkur%C5%8D_Tsukishima#The_Lost_Substitute_Shinigami_arc",
+      "ok": true,
+      "canonical": "Shūkurō Tsukishima",
+      "revision": 619475,
+      "pageID": 43808,
+      "section": "The_Lost_Substitute_Shinigami_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Sh%C5%ABkur%C5%8D_Tsukishima#The_Lost_Substitute_Shinigami_arc"
+    },
+    "Silbern": {
+      "url": "https://bleach.fandom.com/wiki/Silbern",
+      "ok": true,
+      "canonical": "Silbern",
+      "revision": 616381,
+      "pageID": 85197,
+      "resolved": "https://bleach.fandom.com/wiki/Silbern"
+    },
+    "Silbern#Overview": {
+      "url": "https://bleach.fandom.com/wiki/Silbern#Overview",
+      "ok": true,
+      "canonical": "Silbern",
+      "revision": 616381,
+      "pageID": 85197,
+      "section": "Overview",
+      "resolved": "https://bleach.fandom.com/wiki/Silbern#Overview"
+    },
+    "Silbern#Seed of Destruction": {
+      "url": "https://bleach.fandom.com/wiki/Silbern#Seed_of_Destruction",
+      "ok": true,
+      "canonical": "Silbern",
+      "revision": 616381,
+      "pageID": 85197,
+      "section": "Seed_of_Destruction",
+      "resolved": "https://bleach.fandom.com/wiki/Silbern#Seed_of_Destruction"
+    },
+    "Silbern#Silbern Locations": {
+      "url": "https://bleach.fandom.com/wiki/Silbern#Silbern_Locations",
+      "ok": true,
+      "canonical": "Silbern",
+      "revision": 616381,
+      "pageID": 85197,
+      "section": "Silbern_Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Silbern#Silbern_Locations"
+    },
+    "Sixth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Sixth_Division#Barracks",
+      "ok": true,
+      "canonical": "Sixth Division",
+      "revision": 592045,
+      "pageID": 2742,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Sixth_Division#Barracks"
+    },
+    "Soul King Palace": {
+      "url": "https://bleach.fandom.com/wiki/Soul_King_Palace",
+      "ok": true,
+      "canonical": "Soul King Palace",
+      "revision": 610525,
+      "pageID": 66529,
+      "resolved": "https://bleach.fandom.com/wiki/Soul_King_Palace"
+    },
+    "Soul King Palace#Defenses": {
+      "url": "https://bleach.fandom.com/wiki/Soul_King_Palace#Defenses",
+      "ok": true,
+      "canonical": "Soul King Palace",
+      "revision": 610525,
+      "pageID": 66529,
+      "section": "Defenses",
+      "resolved": "https://bleach.fandom.com/wiki/Soul_King_Palace#Defenses"
+    },
+    "Soul King Palace#Guards": {
+      "url": "https://bleach.fandom.com/wiki/Soul_King_Palace#Guards",
+      "ok": true,
+      "canonical": "Soul King Palace",
+      "revision": 610525,
+      "pageID": 66529,
+      "section": "Guards",
+      "resolved": "https://bleach.fandom.com/wiki/Soul_King_Palace#Guards"
+    },
+    "Soul King Palace#Soul King Palace Layout": {
+      "url": "https://bleach.fandom.com/wiki/Soul_King_Palace#Soul_King_Palace_Layout",
+      "ok": true,
+      "canonical": "Soul King Palace",
+      "revision": 610525,
+      "pageID": 66529,
+      "section": "Soul_King_Palace_Layout",
+      "resolved": "https://bleach.fandom.com/wiki/Soul_King_Palace#Soul_King_Palace_Layout"
+    },
+    "Soul Society": {
+      "url": "https://bleach.fandom.com/wiki/Soul_Society",
+      "ok": true,
+      "canonical": "Soul Society",
+      "revision": 615517,
+      "pageID": 2099,
+      "resolved": "https://bleach.fandom.com/wiki/Soul_Society"
+    },
+    "Study Chamber": {
+      "url": "https://bleach.fandom.com/wiki/Study_Chamber",
+      "ok": true,
+      "canonical": "Study Chamber",
+      "revision": 592692,
+      "pageID": 5022,
+      "resolved": "https://bleach.fandom.com/wiki/Study_Chamber"
+    },
+    "Study Chamber#Karakura Hospital Study Chamber": {
+      "url": "https://bleach.fandom.com/wiki/Study_Chamber#Karakura_Hospital_Study_Chamber",
+      "ok": true,
+      "canonical": "Study Chamber",
+      "revision": 592692,
+      "pageID": 5022,
+      "section": "Karakura_Hospital_Study_Chamber",
+      "resolved": "https://bleach.fandom.com/wiki/Study_Chamber#Karakura_Hospital_Study_Chamber"
+    },
+    "Study Chamber#Sōkyoku Hill Study Chamber": {
+      "url": "https://bleach.fandom.com/wiki/Study_Chamber#S%C5%8Dkyoku_Hill_Study_Chamber",
+      "ok": true,
+      "canonical": "Study Chamber",
+      "revision": 592692,
+      "pageID": 5022,
+      "section": "Sōkyoku_Hill_Study_Chamber",
+      "resolved": "https://bleach.fandom.com/wiki/Study_Chamber#S%C5%8Dkyoku_Hill_Study_Chamber"
+    },
+    "Study Chamber#Urahara Shop Study Chamber": {
+      "url": "https://bleach.fandom.com/wiki/Study_Chamber#Urahara_Shop_Study_Chamber",
+      "ok": true,
+      "canonical": "Study Chamber",
+      "revision": 592692,
+      "pageID": 5022,
+      "section": "Urahara_Shop_Study_Chamber",
+      "resolved": "https://bleach.fandom.com/wiki/Study_Chamber#Urahara_Shop_Study_Chamber"
+    },
+    "Study Chamber#Visored warehouse Study Chamber": {
+      "url": "https://bleach.fandom.com/wiki/Study_Chamber#Visored_warehouse_Study_Chamber",
+      "ok": true,
+      "canonical": "Study Chamber",
+      "revision": 592692,
+      "pageID": 5022,
+      "section": "Visored_warehouse_Study_Chamber",
+      "resolved": "https://bleach.fandom.com/wiki/Study_Chamber#Visored_warehouse_Study_Chamber"
+    },
+    "Sōkyoku Hill": {
+      "url": "https://bleach.fandom.com/wiki/S%C5%8Dkyoku_Hill",
+      "ok": true,
+      "canonical": "Sōkyoku Hill",
+      "revision": 617733,
+      "pageID": 10003,
+      "resolved": "https://bleach.fandom.com/wiki/S%C5%8Dkyoku_Hill"
+    },
+    "Tenth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Tenth_Division#Barracks",
+      "ok": true,
+      "canonical": "Tenth Division",
+      "revision": 592047,
+      "pageID": 2756,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Tenth_Division#Barracks"
+    },
+    "Third Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Third_Division#Barracks",
+      "ok": true,
+      "canonical": "Third Division",
+      "revision": 601372,
+      "pageID": 2722,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Third_Division#Barracks"
+    },
+    "Thirteenth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Thirteenth_Division#Barracks",
+      "ok": true,
+      "canonical": "Thirteenth Division",
+      "revision": 613603,
+      "pageID": 2771,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Thirteenth_Division#Barracks"
+    },
+    "Tres Cifras": {
+      "url": "https://bleach.fandom.com/wiki/Tres_Cifras",
+      "ok": true,
+      "canonical": "Las Noches",
+      "revision": 607981,
+      "pageID": 2211,
+      "section": "Locations",
+      "resolved": "https://bleach.fandom.com/wiki/Las_Noches#Locations"
+    },
+    "Twelfth Division#Barracks": {
+      "url": "https://bleach.fandom.com/wiki/Twelfth_Division#Barracks",
+      "ok": true,
+      "canonical": "Twelfth Division",
+      "revision": 602674,
+      "pageID": 2763,
+      "section": "Barracks",
+      "resolved": "https://bleach.fandom.com/wiki/Twelfth_Division#Barracks"
+    },
+    "Urahara Shop": {
+      "url": "https://bleach.fandom.com/wiki/Urahara_Shop",
+      "ok": true,
+      "canonical": "Urahara Shop",
+      "revision": 602967,
+      "pageID": 2406,
+      "resolved": "https://bleach.fandom.com/wiki/Urahara_Shop"
+    },
+    "Valley of Screams": {
+      "url": "https://bleach.fandom.com/wiki/Valley_of_Screams",
+      "ok": true,
+      "canonical": "Valley of Screams",
+      "revision": 597441,
+      "pageID": 2446,
+      "resolved": "https://bleach.fandom.com/wiki/Valley_of_Screams"
+    },
+    "Valley of Screams/Movie Continuity": {
+      "url": "https://bleach.fandom.com/wiki/Valley_of_Screams/Movie_Continuity",
+      "ok": true,
+      "canonical": "Valley of Screams/Movie Continuity",
+      "revision": 593345,
+      "pageID": 129732,
+      "resolved": "https://bleach.fandom.com/wiki/Valley_of_Screams/Movie_Continuity"
+    },
+    "Wahrwelt": {
+      "url": "https://bleach.fandom.com/wiki/Wahrwelt",
+      "ok": true,
+      "canonical": "Wahrwelt",
+      "revision": 615340,
+      "pageID": 103772,
+      "resolved": "https://bleach.fandom.com/wiki/Wahrwelt"
+    },
+    "Wahrwelt#Access": {
+      "url": "https://bleach.fandom.com/wiki/Wahrwelt#Access",
+      "ok": true,
+      "canonical": "Wahrwelt",
+      "revision": 615340,
+      "pageID": 103772,
+      "section": "Access",
+      "resolved": "https://bleach.fandom.com/wiki/Wahrwelt#Access"
+    },
+    "Xcution#Headquarters": {
+      "url": "https://bleach.fandom.com/wiki/Xcution#Headquarters",
+      "ok": true,
+      "canonical": "Xcution",
+      "revision": 617465,
+      "pageID": 41300,
+      "section": "Headquarters",
+      "resolved": "https://bleach.fandom.com/wiki/Xcution#Headquarters"
+    },
+    "Zangetsu (Quincy Powers)#Fake Karakura Town arc": {
+      "url": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#Fake_Karakura_Town_arc",
+      "ok": true,
+      "canonical": "Zangetsu (Quincy Powers)",
+      "revision": 619962,
+      "pageID": 11774,
+      "section": "Fake_Karakura_Town_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#Fake_Karakura_Town_arc"
+    },
+    "Zangetsu (Quincy Powers)#Soul Society arc": {
+      "url": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#Soul_Society_arc",
+      "ok": true,
+      "canonical": "Zangetsu (Quincy Powers)",
+      "revision": 619962,
+      "pageID": 11774,
+      "section": "Soul_Society_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#Soul_Society_arc"
+    },
+    "Zangetsu (Quincy Powers)#The Thousand-Year Blood War arc": {
+      "url": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#The_Thousand-Year_Blood_War_arc",
+      "ok": true,
+      "canonical": "Zangetsu (Quincy Powers)",
+      "revision": 619962,
+      "pageID": 11774,
+      "section": "The_Thousand-Year_Blood_War_arc",
+      "resolved": "https://bleach.fandom.com/wiki/Zangetsu_(Quincy_Powers)#The_Thousand-Year_Blood_War_arc"
+    },
+    "Zanpakutō#Inner World": {
+      "url": "https://bleach.fandom.com/wiki/Zanpakut%C5%8D#Inner_World",
+      "ok": true,
+      "canonical": "Zanpakutō",
+      "revision": 619358,
+      "pageID": 2116,
+      "section": "Inner_World",
+      "resolved": "https://bleach.fandom.com/wiki/Zanpakut%C5%8D#Inner_World"
+    }
+  }
+}

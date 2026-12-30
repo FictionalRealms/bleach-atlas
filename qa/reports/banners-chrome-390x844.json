@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-28T06:09:48.931Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "390x844",
+  "checks": [
+    {
+      "view": "front",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    },
+    {
+      "view": "right",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    },
+    {
+      "view": "left",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    }
+  ],
+  "issues": []
+}

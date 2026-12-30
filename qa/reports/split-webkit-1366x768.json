@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28T06:17:13.800Z",
+  "engine": "webkit",
+  "version": "27.2",
+  "size": "1366x768",
+  "ratio": "2",
+  "records": [
+    {
+      "id": "soul",
+      "first": "#/soul/compare/50",
+      "at": "#/soul/compare/67",
+      "passed": true
+    },
+    {
+      "id": "human",
+      "first": "#/human/compare/49",
+      "at": "#/human/compare/60",
+      "passed": true
+    }
+  ],
+  "issues": []
+}

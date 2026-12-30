@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-28T05:42:19.955Z",
+  "version": "159.0.8154.113",
+  "engine": "chrome",
+  "mode": "reduced",
+  "size": "390x844",
+  "checks": [
+    {
+      "layer": "soul",
+      "id": "hill",
+      "action": "Escape",
+      "deviation": 0
+    },
+    {
+      "layer": "human",
+      "id": "shop",
+      "action": "browser",
+      "deviation": 0
+    },
+    {
+      "layer": "hueco/noches",
+      "id": "espada",
+      "action": "folio",
+      "deviation": 0
+    },
+    {
+      "layer": "human/replica",
+      "id": "kira-pillar",
+      "action": "Escape",
+      "deviation": 0
+    },
+    {
+      "layer": "shadow",
+      "id": "sky-stair",
+      "action": "browser",
+      "deviation": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28T06:24:59.179Z",
+  "version": "159.0.8154.113",
+  "engine": "chrome",
+  "motion": "normal",
+  "size": "1512x952",
+  "checks": [
+    "Seven connected realms and a working renderer",
+    "Passage overlay and route selection",
+    "Karakura, shop, chamber and gate into the Dangai",
+    "Drag orbit, reset and clean view",
+    "Time transition in both directions with a preserved camera",
+    "All thirteen barracks, related rooms, browser history",
+    "Number picker, projected sector, search and unnamed district",
+    "Keyboard search and Garganta crossing",
+    "All seven realms, all crossing types and the later palace",
+    "No unexpected requests or runtime errors"
+  ],
+  "errors": [],
+  "remote": []
+}

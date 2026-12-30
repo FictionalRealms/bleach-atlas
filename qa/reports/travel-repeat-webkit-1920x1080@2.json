@@ -1,0 +1,123 @@
+{
+  "at": "2026-12-28T06:11:08.670Z",
+  "engine": "webkit",
+  "size": "1920x1080",
+  "ratio": "2",
+  "version": "27.2",
+  "mode": "measure",
+  "results": [
+    {
+      "step": "a-human",
+      "n": 92,
+      "max_ms": 34,
+      "p95_ms": 24,
+      "over24ms": 4,
+      "hash": "#/human"
+    },
+    {
+      "step": "b-replica",
+      "n": 121,
+      "max_ms": 26,
+      "p95_ms": 17,
+      "over24ms": 1,
+      "hash": "#/human/replica"
+    },
+    {
+      "step": "c-town",
+      "n": 109,
+      "max_ms": 45,
+      "p95_ms": 18,
+      "over24ms": 3,
+      "hash": "#/human"
+    },
+    {
+      "step": "d-shop",
+      "n": 105,
+      "max_ms": 53,
+      "p95_ms": 15,
+      "over24ms": 1,
+      "hash": "#/human/human/shop"
+    },
+    {
+      "step": "e-all",
+      "n": 89,
+      "max_ms": 40,
+      "p95_ms": 19,
+      "over24ms": 1,
+      "hash": "#/"
+    },
+    {
+      "step": "f-soul",
+      "n": 101,
+      "max_ms": 30,
+      "p95_ms": 17,
+      "over24ms": 2,
+      "hash": "#/soul"
+    },
+    {
+      "step": "g-war",
+      "n": 105,
+      "max_ms": 46,
+      "p95_ms": 17,
+      "over24ms": 1,
+      "hash": "#/soul/invasion"
+    },
+    {
+      "step": "h-court",
+      "n": 121,
+      "max_ms": 34,
+      "p95_ms": 12,
+      "over24ms": 2,
+      "hash": "#/soul"
+    },
+    {
+      "step": "i-squads",
+      "n": 110,
+      "max_ms": 22,
+      "p95_ms": 13,
+      "over24ms": 0,
+      "hash": "#/soul/squads"
+    },
+    {
+      "step": "j-squad1",
+      "n": 113,
+      "max_ms": 18,
+      "p95_ms": 12,
+      "over24ms": 0,
+      "hash": "#/soul/squads/squad-1"
+    },
+    {
+      "step": "k-home",
+      "n": 111,
+      "max_ms": 14,
+      "p95_ms": 12,
+      "over24ms": 0,
+      "hash": "#/"
+    },
+    {
+      "step": "l-desert",
+      "n": 109,
+      "max_ms": 20,
+      "p95_ms": 12,
+      "over24ms": 0,
+      "hash": "#/hueco"
+    },
+    {
+      "step": "m-noches",
+      "n": 110,
+      "max_ms": 22,
+      "p95_ms": 13,
+      "over24ms": 0,
+      "hash": "#/hueco/noches"
+    },
+    {
+      "step": "n-gate",
+      "n": 194,
+      "max_ms": 54,
+      "p95_ms": 12,
+      "over24ms": 1,
+      "hash": "#/soul"
+    }
+  ],
+  "err": []
+}

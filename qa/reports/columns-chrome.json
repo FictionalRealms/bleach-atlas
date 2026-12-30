@@ -1,0 +1,171 @@
+{
+  "at": "2026-12-28T03:30:59.183Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "measurements": [
+    {
+      "size": "320x658",
+      "articles": 295,
+      "scrollable": 283,
+      "condensed": 0,
+      "tallest": [
+        [
+          "cannon",
+          298
+        ],
+        [
+          "hill",
+          297
+        ],
+        [
+          "seireitei",
+          293
+        ],
+        [
+          "council",
+          284
+        ]
+      ]
+    },
+    {
+      "size": "390x844",
+      "articles": 295,
+      "scrollable": 165,
+      "condensed": 0,
+      "tallest": [
+        [
+          "council",
+          197
+        ],
+        [
+          "hill",
+          193
+        ],
+        [
+          "cannon",
+          191
+        ],
+        [
+          "seireitei",
+          189
+        ]
+      ]
+    },
+    {
+      "size": "844x390",
+      "articles": 295,
+      "scrollable": 293,
+      "condensed": 0,
+      "tallest": [
+        [
+          "seireitei",
+          306
+        ],
+        [
+          "council",
+          296
+        ],
+        [
+          "cannon",
+          292
+        ],
+        [
+          "clinic",
+          289
+        ]
+      ]
+    },
+    {
+      "size": "820x696",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 22,
+      "tallest": []
+    },
+    {
+      "size": "1024x768",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 13,
+      "tallest": []
+    },
+    {
+      "size": "1152x720",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 33,
+      "tallest": []
+    },
+    {
+      "size": "1280x720",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 29,
+      "tallest": []
+    },
+    {
+      "size": "1366x768",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 16,
+      "tallest": []
+    },
+    {
+      "size": "1440x900",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 0,
+      "tallest": []
+    },
+    {
+      "size": "1512x952",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 0,
+      "tallest": []
+    },
+    {
+      "size": "1600x960",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 0,
+      "tallest": []
+    },
+    {
+      "size": "1920x800",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 4,
+      "tallest": []
+    },
+    {
+      "size": "1920x1080",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 4,
+      "tallest": []
+    },
+    {
+      "size": "2560x1440",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 4,
+      "tallest": []
+    },
+    {
+      "size": "3440x1440",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 11,
+      "tallest": []
+    },
+    {
+      "size": "3840x2160",
+      "articles": 295,
+      "scrollable": 0,
+      "condensed": 0,
+      "tallest": []
+    }
+  ],
+  "problems": []
+}

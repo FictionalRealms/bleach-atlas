@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-28T06:18:20.725Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "size": "390x844",
+  "records": [
+    {
+      "from": "#/human/human/clinic",
+      "target": "#/human/human/ichigo-room",
+      "title": "Enter Ichigo’s Bedroom",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/human/shop",
+      "target": "#/human/study",
+      "title": "Enter Under the Shop",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/human/school",
+      "target": "#/human/human/high-class",
+      "title": "Enter Ichigo’s Classroom",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/human/fake",
+      "target": "#/human/replica",
+      "title": "Enter Fake Karakura",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/human/inner",
+      "target": "#/human/inner",
+      "title": "Enter Inner World",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/human/counter",
+      "target": "#/human/study",
+      "title": "Enter Under the Shop",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/tower",
+      "target": "#/soul/soul/tower-cell",
+      "title": "Enter Rukia’s Cell",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/46",
+      "target": "#/soul/court",
+      "title": "Enter Central 46",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/secret",
+      "target": "#/soul/training",
+      "title": "Enter Under the Hill",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/underground",
+      "target": "#/soul/prison",
+      "title": "Enter Under the Court",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/fixed-gate",
+      "target": "#/dangai",
+      "title": "To Dangai via Senkaimon",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/cliff-stair",
+      "target": "#/soul/soul/secret",
+      "title": "Enter Hill Study Chamber",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/comms",
+      "target": "#/soul/soul/ninth-room",
+      "title": "Enter Ninth Communication Room",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/cannon",
+      "target": "#/royal",
+      "title": "To Soul King Palace via Tenchūren",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-n62",
+      "target": "#/soul/rukon/district-n62/street",
+      "title": "Visit Kagarashi",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-n79",
+      "target": "#/soul/rukon/district-n79/street",
+      "title": "Visit Kusajishi",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-n80",
+      "target": "#/soul/rukon/district-n80/street",
+      "title": "Visit Zaraki",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-e37",
+      "target": "#/soul/rukon/district-e37/street",
+      "title": "Visit Ryūgon",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-e76",
+      "target": "#/soul/rukon/district-e76/street",
+      "title": "Visit Sakahone",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-s78",
+      "target": "#/soul/rukon/district-s78/street",
+      "title": "Visit Inuzuri",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-w1",
+      "target": "#/soul/rukon/district-w1/street",
+      "title": "Visit Junrinan",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-w3",
+      "target": "#/soul/rukon/district-w3/street",
+      "title": "Visit Hokutan",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/rukon/district-w64",
+      "target": "#/soul/rukon/district-w64/street",
+      "title": "Visit Sabitsura",
+      "input": "tap"
+    },
+    {
+      "from": "#/royal/royal/tenchuren",
+      "target": "#/soul",
+      "title": "To Soul Society via Tenchūren",
+      "input": "tap"
+    },
+    {
+      "from": "#/royal/royal/chokaimon",
+      "target": "#/human",
+      "title": "To Human World via Chōkaimon",
+      "input": "tap"
+    },
+    {
+      "from": "#/hueco/hueco/noches",
+      "target": "#/hueco/noches",
+      "title": "Enter Las Noches",
+      "input": "tap"
+    },
+    {
+      "from": "#/hueco/hueco/forest",
+      "target": "#/hueco/forest",
+      "title": "Enter Forest of Menos",
+      "input": "tap"
+    },
+    {
+      "from": "#/hueco/forest/exit",
+      "target": "#/hueco",
+      "title": "Enter Desert",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/dangai/senkaimon",
+      "target": "#/human",
+      "title": "To Human World via Senkaimon",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/dangai/boundary",
+      "target": "#/soul",
+      "title": "To Soul Society via Senkaimon",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/void/garganta",
+      "target": "#/hueco",
+      "title": "To Hueco Mundo via Garganta",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/void/kuumon",
+      "target": "#/human",
+      "title": "To Human World via Garganta",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/void/keikaigi",
+      "target": "#/hueco",
+      "title": "To Hueco Mundo via Garganta",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/void/descorrer",
+      "target": "#/hueco",
+      "title": "To Hueco Mundo via Garganta",
+      "input": "tap"
+    },
+    {
+      "from": "#/dangai/void/railcar",
+      "target": "#/royal/wahr",
+      "title": "To Wahrwelt via Valley of Screams",
+      "input": "tap"
+    },
+    {
+      "from": "#/shadow/shadow/silbern",
+      "target": "#/shadow/fortress",
+      "title": "Enter Inside Silbern",
+      "input": "tap"
+    },
+    {
+      "from": "#/shadow/shadow/sun",
+      "target": "#/royal/wahr",
+      "title": "To Wahrwelt via Gate of the Sun",
+      "input": "tap"
+    },
+    {
+      "from": "#/shadow/shadow/sky-stair",
+      "target": "#/shadow/fortress/prison",
+      "title": "Enter Harribel’s Prison",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/invasion/replica-cannon",
+      "target": "#/royal",
+      "title": "To Soul King Palace via Replica Cannon",
+      "input": "tap"
+    },
+    {
+      "from": "#/hell/hell/gates",
+      "target": "#/human",
+      "title": "To Human World via Gates of Hell",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/study/shop-gate",
+      "target": "#/dangai",
+      "title": "To Dangai via Senkaimon",
+      "input": "tap"
+    },
+    {
+      "from": "#/human/study/shop-rift",
+      "target": "#/hueco",
+      "title": "To Hueco Mundo via Garganta",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/hill",
+      "target": "#/soul/soul/bridge",
+      "title": "Open Senzaikyū Bridge",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/hill",
+      "target": "#/soul/soul/cliff-stair",
+      "title": "Open Cliff Stair",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/srdi",
+      "target": "#/soul/soul/tools",
+      "title": "Open Reinō Workshop",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/srdi",
+      "target": "#/soul/soul/waves",
+      "title": "Open Spiritual Wave Lab",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/srdi",
+      "target": "#/soul/soul/comms",
+      "title": "Open Communication Research",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-1",
+      "title": "Open Squad 1 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-2",
+      "title": "Open Squad 2 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-3",
+      "title": "Open Squad 3 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-4",
+      "title": "Open Squad 4 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-5",
+      "title": "Open Squad 5 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-6",
+      "title": "Open Squad 6 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-7",
+      "title": "Open Squad 7 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-8",
+      "title": "Open Squad 8 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-9",
+      "title": "Open Squad 9 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-10",
+      "title": "Open Squad 10 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-11",
+      "title": "Open Squad 11 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-12",
+      "title": "Open Squad 12 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/council",
+      "target": "#/soul/squads/squad-13",
+      "title": "Open Squad 13 Barracks",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/bridge",
+      "target": "#/soul/soul/hill",
+      "title": "Open Sōkyoku Hill",
+      "input": "tap"
+    },
+    {
+      "from": "#/soul/soul/bridge",
+      "target": "#/soul/soul/tower",
+      "title": "Open Senzaikyū",
+      "input": "tap"
+    }
+  ],
+  "issues": []
+}

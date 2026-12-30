@@ -1,0 +1,332 @@
+[
+  {
+    "k": "soul/soul/council",
+    "mode": "base",
+    "fps": 100,
+    "late": 0,
+    "frame": [
+      10,
+      14,
+      17
+    ],
+    "paint": [
+      0.51,
+      1,
+      1
+    ],
+    "labels": [
+      0.08,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "lock",
+    "fps": 100.1,
+    "late": 0,
+    "frame": [
+      9.99,
+      12,
+      12
+    ],
+    "paint": [
+      0.36,
+      1,
+      1
+    ],
+    "labels": [
+      0.03,
+      0,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "ghost",
+    "fps": 100.3,
+    "late": 0,
+    "frame": [
+      9.97,
+      13,
+      16
+    ],
+    "paint": [
+      0.34,
+      1,
+      1
+    ],
+    "labels": [
+      0.15,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "freeze",
+    "fps": 100.1,
+    "late": 0,
+    "frame": [
+      9.99,
+      11,
+      14
+    ],
+    "paint": [
+      0.18,
+      1,
+      1
+    ],
+    "labels": [
+      0,
+      0,
+      0
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "lock",
+    "fps": 98.5,
+    "late": 0,
+    "frame": [
+      10.16,
+      12,
+      22
+    ],
+    "paint": [
+      0.2,
+      1,
+      1
+    ],
+    "labels": [
+      0.06,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "base",
+    "fps": 90.3,
+    "late": 4,
+    "frame": [
+      11.08,
+      17,
+      41
+    ],
+    "paint": [
+      0.23,
+      1,
+      1
+    ],
+    "labels": [
+      0.1,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "freeze",
+    "fps": 99.8,
+    "late": 0,
+    "frame": [
+      10.02,
+      11,
+      14
+    ],
+    "paint": [
+      0.02,
+      0,
+      1
+    ],
+    "labels": [
+      0,
+      0,
+      0
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "ghost",
+    "fps": 91.3,
+    "late": 1,
+    "frame": [
+      10.95,
+      17,
+      34
+    ],
+    "paint": [
+      0.56,
+      1,
+      3
+    ],
+    "labels": [
+      0.25,
+      1,
+      2
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "base",
+    "fps": 66.9,
+    "late": 9,
+    "frame": [
+      14.94,
+      31,
+      97
+    ],
+    "paint": [
+      0.58,
+      1,
+      4
+    ],
+    "labels": [
+      0.33,
+      1,
+      4
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "lock",
+    "fps": 100.8,
+    "late": 0,
+    "frame": [
+      9.92,
+      11,
+      16
+    ],
+    "paint": [
+      0.08,
+      1,
+      1
+    ],
+    "labels": [
+      0.02,
+      0,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "base",
+    "fps": 94.9,
+    "late": 1,
+    "frame": [
+      10.53,
+      18,
+      27
+    ],
+    "paint": [
+      0.2,
+      1,
+      1
+    ],
+    "labels": [
+      0.11,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "ghost",
+    "fps": 100,
+    "late": 0,
+    "frame": [
+      10,
+      13,
+      17
+    ],
+    "paint": [
+      0.21,
+      1,
+      1
+    ],
+    "labels": [
+      0.09,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "freeze",
+    "fps": 100,
+    "late": 0,
+    "frame": [
+      10,
+      11,
+      13
+    ],
+    "paint": [
+      0.04,
+      0,
+      1
+    ],
+    "labels": [
+      0,
+      0,
+      0
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "lock",
+    "fps": 100.1,
+    "late": 0,
+    "frame": [
+      9.99,
+      11,
+      13
+    ],
+    "paint": [
+      0.14,
+      1,
+      1
+    ],
+    "labels": [
+      0.06,
+      1,
+      1
+    ],
+    "buttons": 13
+  },
+  {
+    "k": "soul/soul/council",
+    "mode": "base",
+    "fps": 100,
+    "late": 0,
+    "frame": [
+      10,
+      14,
+      19
+    ],
+    "paint": [
+      0.14,
+      1,
+      1
+    ],
+    "labels": [
+      0.1,
+      1,
+      1
+    ],
+    "buttons": 13
+  }
+]

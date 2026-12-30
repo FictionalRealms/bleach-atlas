@@ -1,0 +1,28 @@
+{
+  "name": "bleach-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:wiki": "node scripts/check-links.mjs",
+    "check:regions": "node scripts/check-regions.mjs",
+    "check:clips": "node qa/verify-player.mjs",
+    "check:journey": "node qa/journey.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/anton": "6.0.1",
+    "@fontsource/barlow-condensed": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}

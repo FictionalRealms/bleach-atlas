@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-28T06:09:50.555Z",
+  "engine": "webkit",
+  "version": "27.2",
+  "size": "390x844",
+  "checks": [
+    {
+      "view": "front",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    },
+    {
+      "view": "right",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    },
+    {
+      "view": "left",
+      "visible": 13,
+      "good": 65,
+      "total": 65,
+      "wrong": []
+    }
+  ],
+  "issues": []
+}

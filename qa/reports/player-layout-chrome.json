@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-28T05:41:56.424Z",
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "results": [
+    {
+      "size": "320x568",
+      "count": 8,
+      "issues": [],
+      "minWidth": 288,
+      "minHeight": 200
+    },
+    {
+      "size": "320x658",
+      "count": 8,
+      "issues": [],
+      "minWidth": 288,
+      "minHeight": 200
+    },
+    {
+      "size": "375x667",
+      "count": 8,
+      "issues": [],
+      "minWidth": 341,
+      "minHeight": 200
+    },
+    {
+      "size": "390x844",
+      "count": 8,
+      "issues": [],
+      "minWidth": 355,
+      "minHeight": 200
+    },
+    {
+      "size": "430x932",
+      "count": 8,
+      "issues": [],
+      "minWidth": 392,
+      "minHeight": 220
+    },
+    {
+      "size": "740x630",
+      "count": 8,
+      "issues": [],
+      "minWidth": 427,
+      "minHeight": 240
+    },
+    {
+      "size": "568x320",
+      "count": 8,
+      "issues": [],
+      "minWidth": 211,
+      "minHeight": 200
+    },
+    {
+      "size": "667x375",
+      "count": 8,
+      "issues": [],
+      "minWidth": 211,
+      "minHeight": 200
+    },
+    {
+      "size": "844x390",
+      "count": 8,
+      "issues": [],
+      "minWidth": 248,
+      "minHeight": 200
+    },
+    {
+      "size": "1024x656",
+      "count": 8,
+      "issues": [],
+      "minWidth": 272,
+      "minHeight": 200
+    },
+    {
+      "size": "1280x720",
+      "count": 8,
+      "issues": [],
+      "minWidth": 328,
+      "minHeight": 200
+    },
+    {
+      "size": "1366x768",
+      "count": 8,
+      "issues": [],
+      "minWidth": 350,
+      "minHeight": 200
+    },
+    {
+      "size": "1512x952",
+      "count": 8,
+      "issues": [],
+      "minWidth": 388,
+      "minHeight": 218
+    },
+    {
+      "size": "1920x1080",
+      "count": 8,
+      "issues": [],
+      "minWidth": 493,
+      "minHeight": 277
+    },
+    {
+      "size": "3840x2160",
+      "count": 8,
+      "issues": [],
+      "minWidth": 671,
+      "minHeight": 377
+    }
+  ],
+  "errors": []
+}
