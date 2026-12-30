@@ -1,12 +1,12 @@
 # BLEACH · Realm Atlas
 
-[**Explore the seven realms**](https://fictionalrealms.github.io/bleach-atlas/) · [Map sources and credits](SOURCES.md)
+[**Explore the seven realms**](https://fictionalrealms.github.io/bleach-atlas/) · [Map sources and credits](SOURCES.md) · [Deploy your own site](DEPLOYMENT.md)
 
 An unofficial fan atlas of Tite Kubo’s *Bleach*. Follow a passage from Karakura Town to Soul Society or compare Seireitei before and during the invasion.
 
 Seven realms, 23 maps and 260 named places. All 320 Rukongai districts are addressable, including nine with named street views. The atlas contains full spoilers through Thousand-Year Blood War and the Hell one-shot.
 
-![The seven realms and their crossings](qa/screens/overview.png)
+[![The seven realms and their crossings](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/overview.png)](https://fictionalrealms.github.io/bleach-atlas/)
 
 ## Run locally
 
@@ -28,7 +28,7 @@ Node.js 20 or newer is the only runtime requirement. `node start.mjs` works dire
 4. Follow the **Garganta** to Hueco Mundo, open **Las Noches** and choose a numbered chair in the **Espada Meeting Hall**. The chair opens the corresponding quarters or battlefield. The dark space around the realms is itself explorable under **Dangai → Garganta**.
 5. In **Schatten Bereich**, enter **Silbern** or follow the **Gate of the Sun** to the later palace. The **Valley of Screams** links that palace to the Garganta.
 
-Select a miniature, its name, a route or a point on the map. A small red doorway leads to another view. A triangle marks a scene available in the place’s article. The **Index** lists every section, including chambers. A section heading there opens its list, and **Open map** enters that view. Location addresses in the browser bar can be bookmarked or copied. They use the local server’s address.
+Select a miniature, its name, a route or a point on the map. A small red doorway leads to another view. A triangle marks a scene available in the place’s article. The **Index** lists every section, including chambers. A section heading there opens its list, and **Open map** enters that view. Location addresses in the browser bar can be bookmarked or copied. For a link others can open, copy the address from the published site.
 
 | Control | Action |
 | --- | --- |
@@ -63,7 +63,7 @@ To attach a scene, use the same ID in `clips.js`. Enter the video ID, a short ca
 
 ## Privacy and references
 
-The server binds only to the loopback interface. The map, fonts and models work without a network connection. It has no analytics, account, deployment or database. A Wiki link opens a third-party page. A scene loads YouTube’s privacy-enhanced player only after a click. The provider receives normal network information and may serve ads. Player availability can change by region and date. No videos, soundtracks, manga pages or anime stills are stored with the atlas.
+The local preview server listens only on your computer. The map, fonts and models are bundled in `public/`. The atlas has no built-in analytics, user accounts or database. A Wiki link opens a third-party page. A scene loads YouTube’s privacy-enhanced player only after a click. The provider receives normal network information and may serve ads. Player availability can change by region and date. No videos, soundtracks, manga pages or anime stills are stored with the atlas.
 
 Read [DECISIONS.md](DECISIONS.md) for the treatment of incomplete geography and different continuities, [SOURCES.md](SOURCES.md) for references and [qa/CRITIQUE.md](qa/CRITIQUE.md) for the browser review log.
 
@@ -98,13 +98,3 @@ node qa/bench.mjs chrome 3840 2160 1 all,soul,human,shadow,royal,hueco,dangai,he
 The Chrome tests use the installed Google Chrome. Browser tools start a second server on a free loopback port and stop it at the end. Live audits need internet access. Each full clip check plays all 50 excerpts at normal speed and takes about 24 minutes on this Mac. Use `npm run check:clips -- --resume` to reuse matching successful checks from the past six hours in the same browser version. You can combine it with `--webkit`. The layout check is separate and uses an empty frame.
 
 See [the verification notes](qa/README.md) for results and limitations.
-
-
-## Publishing updates
-
-GitHub Pages serves the root of the `gh-pages` branch. After testing and committing changes to `public/` on `main`, run the following commands from the repository root.
-
-```sh
-git push origin main
-git subtree push --prefix public origin gh-pages
-```

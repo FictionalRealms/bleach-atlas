@@ -8,7 +8,7 @@ The first 1600 × 940 overview had a convincing negative-space composition, but 
 
 I reworked the route splines, moved their captions to the free spans, opened the palace angle and introduced an ink vortex around the near Senkaimon. The cutaway in the Dangai now exposes the path and the Cleaner. I replaced radial dots with irregular blocks, gabled homes, trees and four avenues. Each model bakes a light field and an overhead field for printed shadows. Label collision tests now use rendered text widths. Follow-up shots at 1600 × 940 and 3840 × 2160 show separated titles and routes and a legible central court.
 
-![Two early iterations of the seven-realm overview](screens/composition.jpg)
+![Two early iterations of the seven-realm overview](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/composition.jpg)
 
 ## 02 / Close views and precision
 
@@ -86,7 +86,7 @@ The training passage looked like another view of the Cleaner. The Two Zangetsu s
 
 The original framing hid the relation of the bridge, the stair and the cell. I rebuilt the hill section around the walk from the tower. In the next capture the cave was dark enough to disappear, so I opened the rock face and set the entrance by hand. The bridge now leads in both directions. I replaced a closed roof at Central 46 with a separated upper compound and exposed hall, then added exterior ribs to make the cut legible when rotated.
 
-![Sōkyoku Hill and the path to the tower](screens/hill.jpg)
+![Sōkyoku Hill and the path to the tower](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/hill.jpg)
 
 [Compare Central 46](screens/assembly.jpg)
 
@@ -100,7 +100,7 @@ At 1366 × 768 the last links and page controls slipped below the article. I mov
 
 The commander’s office and the captains’ meeting opened on almost the same tiled roof. I built the rooms, framed the distant tower in the office window and turned the thirteen hanging standards into entrances. In the first hall capture the transparent parts of the central lettering printed white. Fixing the material restored the fabric around the glyph. I adjusted the infirmary angle to expose the beds and made the academy targets opaque. The small-screen check found a covered button, so label placement now reserves the projected control positions before adding names. I reopened all twenty rooms from their compounds and came back through their headers and Escape.
 
-![Captains’ Assembly before and after the interior study](screens/banners.jpg)
+![Captains’ Assembly before and after the interior study](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/banners.jpg)
 
 ## 17 / A playing scene in a short window
 
@@ -120,7 +120,7 @@ The [first double-density WebKit travel run](reports/before-webkit-travel.json) 
 
 Four frames from the revised invasion show the title staying legible and the camera holding its angle as the Wandenreich reaches the walls. I repeated the transition in both directions, checked Karakura and tried moving between ten buildings before committing to a visit. The active model survived the sequence and the last choice still opened correctly.
 
-![Four frames of the second invasion, read from left to right](screens/sequence.jpg)
+![Four frames of the second invasion, read from left to right](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/sequence.jpg)
 
 
 ## 20 / When the banner points to the next squad
@@ -129,7 +129,7 @@ A [WebKit orbit](reports/before-banners-webkit.json) of the Captains’ Assembly
 
 I now project the height and the slant of each standard and move the target with a single transform. The first version covered the border stitching, so the edge of Squad 12 could catch clicks meant for 10. Pulling the target inside the stitching fixed it. Both captures below use the same camera and pointer coordinates. The right one now names Squad 8.
 
-![Squad 8 at the same angle before and after correcting the hit area](screens/targets.png)
+![Squad 8 at the same angle before and after correcting the hit area](https://cdn.jsdelivr.net/gh/FictionalRealms/bleach-atlas@a1273bd2b04eda45b337df405b3e0650442ae684/qa/screens/targets.png)
 
 A separate [test](banners.mjs) projects five points on each banner from the geometry. It checks which control would receive a click and repeats the old misdirected click. I tried three angles at five browser sizes. All 975 points and all five clicks reached the intended squads.
 
